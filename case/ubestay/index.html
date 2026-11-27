@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-title-en="Epoca Base Ube proposal site (WordPress theme) — Case study | Kusal Deelaka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>エポカベース宇部 提案サイト（WordPressテーマ）制作事例｜ディーラカ（Kusal Deelaka）</title>
+  <meta name="description" content="宇部市のホテル「エポカベース宇部」へのご提案用に制作した、WordPressオリジナルテーマの制作事例。課題、構成、設計の判断、3Dルームツアー、担当範囲、Lighthouse の結果と次の改善点。">
+  <meta name="theme-color" content="#0C0517">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://kdeelaka.github.io/case/ubestay/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ディーラカ">
+  <meta property="og:title" content="エポカベース宇部 提案サイト 制作事例｜ディーラカ">
+  <meta property="og:url" content="https://kdeelaka.github.io/case/ubestay/">
+  <meta property="og:image" content="https://kdeelaka.github.io/assets/og-image.jpg">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <script>(function(){var d=document.documentElement,l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('dk-lang')}catch(e){}l=l==='en'?'en':'ja';d.setAttribute('data-lang',l);d.lang=l})();</script>
+  <link rel="stylesheet" href="../../doc.css">
+  <script defer src="../../doc.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main"><span data-l="ja">本文へ移動</span><span data-l="en">Skip to content</span></a>
+
+  <header class="bar">
+    <a class="bar__brand" href="../../" aria-label="ディーラカ"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M81.95 38.37 A34 34 0 1 1 61.63 18.05" fill="none" stroke="#B18CFF" stroke-width="10" stroke-linecap="round"/><circle cx="74.04" cy="25.96" r="10" fill="#FFB877"/></svg><span>ディーラカ</span></a>
+    <nav class="bar__links" aria-label="Main">
+      <a href="../" aria-current="page"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="../../profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 言語">
+      <a href="?lang=ja" data-set-lang="ja" lang="ja" aria-current="true">JA</a>
+      <a href="?lang=en" data-set-lang="en" lang="en" aria-current="false">EN</a>
+    </div>
+  </header>
+
+  <main class="doc" id="main">
+    <ol class="crumbs">
+      <li><a href="../../">ディーラカ</a></li>
+      <li><a href="../"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a></li>
+      <li aria-current="page"><span data-l="ja">エポカベース宇部 提案サイト</span><span data-l="en">Epoca Base Ube</span></li>
+    </ol>
+
+    <div class="kicker">
+      <span class="badge badge--real"><span data-l="ja">ご提案用デモ</span><span data-l="en">Proposal demo</span></span>
+      <span class="badge">WordPress</span>
+      <span class="badge"><span data-l="ja">2026年11月</span><span data-l="en">Nov 2026</span></span>
+    </div>
+
+    <h1 class="title"><span data-l="ja">エポカベース宇部<br>提案サイト</span><span data-l="en">Epoca Base Ube<br>proposal site</span><small data-l="ja">ホテルのためのWordPressオリジナルテーマ</small><small data-l="en">A custom WordPress theme for a city hotel</small></h1>
+
+    <p class="lead" data-l="ja">宇部新川駅の近くにある実在のホテル「エポカベース宇部」へのご提案として作った、WordPressのオリジナルテーマです。ホテルのスタッフが、客室・宿泊プラン・お知らせを管理画面から自分で更新できます。現在の公式サイトではなく、提案用のデモです。</p>
+    <p class="lead" data-l="en">A custom WordPress theme made as a proposal for Epoca Base Ube, a real hotel near Ube-Shinkawa Station. Hotel staff can update rooms, plans and news themselves from the admin screen. It is a proposal demo, not the hotel's official website.</p>
+
+    <dl class="facts">
+      <div><dt data-l="ja">種別</dt><dt data-l="en">Type</dt><dd data-l="ja">実在のホテルへのご提案用デモ</dd><dd data-l="en">Proposal demo for a real hotel</dd></div>
+      <div><dt data-l="ja">担当</dt><dt data-l="en">My role</dt><dd data-l="ja">企画・提案・デザインの方向性・制作・テスト</dd><dd data-l="en">Pitch, design direction, build, testing</dd></div>
+      <div><dt data-l="ja">ページ</dt><dt data-l="en">Pages</dt><dd data-l="ja">トップ、客室、プラン、お知らせ、アクセス、お問い合わせ、英語ページ</dd><dd data-l="en">Home, rooms, plans, news, access, contact, English page</dd></div>
+      <div><dt data-l="ja">デモ</dt><dt data-l="en">Demo</dt><dd><a href="https://kdeelaka.github.io/ubestay-demo/" rel="noopener">kdeelaka.github.io/ubestay-demo/</a></dd></div>
+    </dl>
+
+    <div class="shots shots--wide">
+      <figure class="shot"><img src="../../assets/case/ubestay-3d-overview.webp" width="1100" height="618" alt="3Dルームツアー。ツインルームの3Dモデルを上から見たところ。ベッド、デスク、ユニットバス、入口にラベルが付いている" fetchpriority="high"></figure>
+    </div>
+    <p class="note"><span data-l="ja">3Dルームツアー（上から見る）。ホテルの写真をもとに、家具の配置と色を再現しました。</span><span data-l="en">3D room tour, seen from above. Furniture and colours follow the hotel's photos.</span></p>
+
+    <section class="summary" aria-labelledby="sum-title">
+      <h2 id="sum-title"><span data-l="ja">この事例の要点</span><span data-l="en">In short</span></h2>
+      <p data-l="ja">ホテルの現在の紹介ページは、運営会社のサイトの中の1ページで、このホテルらしさを伝える場所が限られていました。そこで、夜のエントランス写真に合わせた黒とシャンパンゴールドのデザインで、スタッフが自分で更新できるWordPressテーマを作り、ホテルに提案しました。客室・プラン・お知らせは専用の入力画面で管理し、住所や電話番号は1か所で変えると全ページに反映されます。客室は写真だけでは広さや配置が分かりにくいため、3Dで見られるようにしました。Lighthouse ではアクセシビリティ・ベストプラクティスが全ページ100、表示速度はトップページのモバイルで82です。次は客室の実寸と高画質の写真をいただき、内容を正確にすることです。</p>
+      <p data-l="en">The hotel's current page is one page inside the operator's group website, with little room to show this hotel's own character. I built a WordPress theme in charcoal and champagne gold, matching the night-time entrance photos, that staff can update themselves, and proposed it to the hotel. Rooms, plans and news have their own edit screens, and the address and phone are changed in one place for every page. Photos alone don't show a room's size and layout, so each room can be viewed in 3D. Lighthouse: Accessibility and Best Practices 100 on every page; Performance 82 on the mobile home page. Next: get the real room sizes and high-resolution photos from the hotel so the content is exact.</p>
+    </section>
+
+    <section class="sec" aria-labelledby="s1">
+      <div class="sec__head"><span class="sec__num">01</span><h2 class="sec__title" id="s1"><span data-l="ja">課題</span><span data-l="en">The problem</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>現在の紹介ページは運営会社のサイトの中の1ページで、駅近くのホテルとしての魅力（まちに出かける拠点）を伝える場所が限られている。</li>
+          <li>ホテルのスタッフが、プランやお知らせをすぐに更新できる仕組みが必要。</li>
+          <li>客室の写真だけでは、広さ、ベッドと机の位置、浴室の場所が分かりにくい。</li>
+        </ul>
+        <ul data-l="en">
+          <li>The current page is one page inside the operator's group website, with little room to show the hotel's appeal as a base for exploring the city.</li>
+          <li>Staff need a way to update plans and news quickly by themselves.</li>
+          <li>Room photos alone don't show the size, where the bed and desk are, or where the bathroom is.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s2">
+      <div class="sec__head"><span class="sec__num">02</span><h2 class="sec__title" id="s2"><span data-l="ja">対象ユーザー</span><span data-l="en">Who it is for</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li><strong>宿泊を考えている人：</strong>出張や観光で宇部に来る人。スマートフォンで部屋と料金を確かめて、予約サイトへ進みます。</li>
+          <li><strong>海外からのお客様：</strong>英語ページ（/en/）で基本情報を読めます。</li>
+          <li><strong>ホテルのスタッフ：</strong>コードを触らずに、客室・プラン・お知らせを更新します。</li>
+        </ul>
+        <ul data-l="en">
+          <li><strong>Guests:</strong> people visiting Ube for work or travel, checking rooms and prices on a phone before going to the booking system.</li>
+          <li><strong>Overseas guests:</strong> the English page (/en/) has the basics.</li>
+          <li><strong>Hotel staff:</strong> update rooms, plans and news without touching code.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s3">
+      <div class="sec__head"><span class="sec__num">03</span><h2 class="sec__title" id="s3"><span data-l="ja">構成と設計の流れ</span><span data-l="en">Structure and process</span></h2></div>
+      <div class="sec__body">
+        <ol data-l="ja">
+          <li>ホテルにご提案し、公式ページの写真を使う許可をいただく</li>
+          <li>写真を見て、デザインの方向性（夜・黒・シャンパンゴールド・縦書きの明朝体）を決める</li>
+          <li>スタッフが更新する情報（客室・プラン・お知らせ）を洗い出し、入力項目を決める</li>
+          <li>ページ構成を決めて、テーマを制作する</li>
+          <li>スマートフォンとPCで確認し、Lighthouse で計測して軽くする</li>
+          <li>ホテルの方がスマートフォンで見られるよう、デモをリンクで共有する</li>
+        </ol>
+        <ol data-l="en">
+          <li>Pitch to the hotel and get permission to use the photos from their official page</li>
+          <li>Choose the design direction from the photos: night, charcoal, champagne gold, vertical Mincho type</li>
+          <li>List what staff will update (rooms, plans, news) and decide the fields</li>
+          <li>Plan the pages and build the theme</li>
+          <li>Check on phones and desktop, measure with Lighthouse, and make it lighter</li>
+          <li>Share the demo as a link the hotel can open on a phone</li>
+        </ol>
+        <h3><span data-l="ja">トップページの構成図</span><span data-l="en">Home page wireframe</span></h3>
+        <div class="wire">
+          <div class="wire__box wire__box--key"><span data-l="ja">写真のスライドショー ＋ 縦書きのタイトル（一時停止ボタン付き）</span><span data-l="en">Photo slideshow + vertical title (with pause button)</span></div>
+          <div class="wire__box"><span data-l="ja">コンセプト「まちに出かける、ホテル。」</span><span data-l="en">Concept: "a hotel for going out into the city"</span></div>
+          <div class="wire__box"><span data-l="ja">客室（PCは横に流れるギャラリー、スマホはスワイプ）</span><span data-l="en">Rooms (sideways gallery on desktop, swipe on phones)</span></div>
+          <div class="wire__box wire__box--key"><span data-l="ja">客室を3Dで見る（押したときだけ読み込む）</span><span data-l="en">Rooms in 3D (loads only on click)</span></div>
+          <div class="wire__box"><span data-l="ja">おすすめ宿泊プラン → 予約システムへ</span><span data-l="en">Recommended plans → booking system</span></div>
+          <div class="wire__box"><span data-l="ja">設備・サービス ／ お知らせ ／ アクセス</span><span data-l="en">Facilities / news / access</span></div>
+          <div class="wire__box wire__box--cta"><span data-l="ja">ご予約・空室状況</span><span data-l="en">Booking and availability</span></div>
+        </div>
+        <div class="shots shots--wide">
+          <figure class="shot"><img src="../../assets/case/ubestay-3d-inside.webp" width="1100" height="618" alt="3Dルームツアー。ツインルームの中に立って見回したところ" loading="lazy"></figure>
+        </div>
+        <p class="note"><span data-l="ja">「中に入る」：目の高さ（1.5m）から部屋を見回せます。</span><span data-l="en">"Step inside": look around the room from eye height (1.5 m).</span></p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s4">
+      <div class="sec__head"><span class="sec__num">04</span><h2 class="sec__title" id="s4"><span data-l="ja">主な判断</span><span data-l="en">Key decisions</span></h2></div>
+      <div class="sec__body">
+        <div class="decisions">
+          <div class="decision">
+            <h3><span data-l="ja">ブロックテーマではなく、クラシックテーマ</span><span data-l="en">A classic theme, not a block theme</span></h3>
+            <p data-l="ja">スタッフはレイアウトを触らずに、内容だけを更新できます。デザインが崩れる心配がありません。テンプレートの仕組みがコードで見えるので、説明や引き継ぎもしやすくなります。代わりに、ヘッダーの形を変えるには制作者の作業が必要です。</p>
+            <p data-l="en">Staff update content without touching the layout, so the design can't break. The template structure is visible in the code, which makes it easy to explain and hand over. The trade-off: changing the header layout needs a developer.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">ホテルの情報は1か所で管理</span><span data-l="en">Hotel details in one place</span></h3>
+            <p data-l="ja">住所・電話・チェックイン時間・予約URLは、ヘッダー、フッター、アクセス、英語ページ、検索用のデータなど多くの場所に出てきます。管理画面の「カスタマイズ」で一度変えれば、すべてに反映されます。</p>
+            <p data-l="en">The address, phone, check-in times and booking links appear in many places: header, footer, access page, English page and search data. They are set once in the Customizer and used everywhere.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">客室は写真ではなく3Dモデルで</span><span data-l="en">Rooms as a 3D model, not just photos</span></h3>
+            <p data-l="ja">最初はスクロールで写真が流れる演出を作りましたが、お客様の役に立つものではないと判断して作り直しました。3Dモデルなら、部屋全体の配置が分かります。3Dのプログラム（約150KB）はボタンを押したときだけ読み込むので、ページの表示速度は変わりません。</p>
+            <p data-l="en">The first version was a scroll effect with the photos. I decided it looked nice but didn't help a guest, and replaced it. A 3D model shows the whole layout. The 3D code (about 150 KB) loads only when the button is pressed, so it doesn't slow the page down.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">動きは、見る人が選べるように</span><span data-l="en">Motion the visitor can turn off</span></h3>
+            <p data-l="ja">スライドショーには一時停止ボタンを付け、端末で「視差効果を減らす」を選んでいる人には、すべての動きを止めた普通のページを表示します。</p>
+            <p data-l="en">The slideshow has a pause button. Visitors who ask their device to reduce motion get a normal page with all animation off.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s5">
+      <div class="sec__head"><span class="sec__num">05</span><h2 class="sec__title" id="s5"><span data-l="ja">使った技術</span><span data-l="en">Technology</span></h2></div>
+      <div class="sec__body">
+        <ul class="tags">
+          <li data-l="ja">WordPress（クラシックテーマ・PHP）</li><li data-l="en">WordPress (classic theme, PHP)</li>
+          <li data-l="ja">カスタム投稿タイプ・カスタムフィールド</li><li data-l="en">Custom post types and fields</li>
+          <li data-l="ja">カスタマイザー</li><li data-l="en">Customizer</li>
+          <li>GSAP / ScrollTrigger / Lenis</li>
+          <li data-l="ja">three.js（3Dルームツアー）</li><li data-l="en">three.js (3D room tour)</li>
+          <li data-l="ja">構造化データ（Hotel・パンくず）・OGP</li><li data-l="en">Structured data (Hotel, breadcrumbs), OGP</li>
+          <li>WordPress Playground</li>
+          <li>GitHub Pages</li>
+        </ul>
+        <p data-l="ja">お問い合わせフォームは、nonce（なりすまし防止）、入力値の無害化、入力チェックを行ってから送信します。デモでは送信されません。</p>
+        <p data-l="en">The contact form checks a nonce, sanitises and validates input before sending. In the demo, nothing is sent.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s6">
+      <div class="sec__head"><span class="sec__num">06</span><h2 class="sec__title" id="s6"><span data-l="ja">担当範囲</span><span data-l="en">My role</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>ホテルへの提案と、写真を使う許可の取得</li>
+          <li>デザインの方向性と、掲載内容の確認</li>
+          <li>テーマの制作、スマートフォン・PCでの動作確認、Lighthouse での計測</li>
+          <li>デモの公開（GitHub Pages）</li>
+        </ul>
+        <ul data-l="en">
+          <li>Pitching to the hotel and getting permission to use the photos</li>
+          <li>Design direction and content review</li>
+          <li>Building the theme, testing on phones and desktop, measuring with Lighthouse</li>
+          <li>Publishing the demo on GitHub Pages</li>
+        </ul>
+        <p class="muted" data-l="ja">写真はホテルの許可を得てデモに使用しています。このページでは、写真ではなく3Dモデルの画面を載せています。</p>
+        <p class="muted" data-l="en">The photos are used in the demo with the hotel's permission. This page shows the 3D model instead of the photos.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s7">
+      <div class="sec__head"><span class="sec__num">07</span><h2 class="sec__title" id="s7"><span data-l="ja">結果</span><span data-l="en">Results</span></h2></div>
+      <div class="sec__body">
+        <table class="scores">
+          <caption class="vh"><span data-l="ja">Lighthouse スコア（トップページ、2026年11月27日 計測）</span><span data-l="en">Lighthouse scores for the home page, measured 27 Nov 2026</span></caption>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Performance</th><th scope="col">Accessibility</th><th scope="col">Best Practices</th><th scope="col">SEO</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><span data-l="ja">モバイル</span><span data-l="en">Mobile</span></th><td><b class="s-mid">82</b></td><td><b class="s-good">100</b></td><td><b class="s-good">100</b></td><td><b class="s-good">100</b></td></tr>
+            <tr><th scope="row">PC</th><td><b class="s-mid">89</b></td><td><b class="s-good">100</b></td><td><b class="s-good">100</b></td><td><b class="s-good">100</b></td></tr>
+          </tbody>
+        </table>
+        <p class="note"><span data-l="ja">トップページを Lighthouse で計測（2026年11月27日、ローカルのWordPress環境、100点満点）。ほかのページのモバイルは86〜96点です。公開中のデモ（GitHub Pages）を同じ日に3回計測すると、モバイルは40・100・72と大きく変わりました。デモは検索に出ない設定（noindex）にしているため、そちらの SEO は66になります。</span><span data-l="en">Home page measured with Lighthouse on the local WordPress server, 27 November 2026 (out of 100). Other pages score 86–96 on mobile. Measured three times on the same day, the public demo on GitHub Pages scored 40, 100 and 72 on mobile. The demo is set to noindex so it stays out of search results, which makes its SEO score 66.</span></p>
+        <p data-l="ja">トップページは、オープニングとスライドショーがあるため、モバイルの表示速度が少し下がります。演出と速度のバランスを取るため、文字のアニメーションを見えたときだけ準備する、スライドショーの2枚目以降は後から読み込む、などの工夫をしました。</p>
+        <p data-l="en">The home page has an opening animation and a slideshow, so mobile Performance is a little lower. To balance motion and speed, headings are prepared for animation only when they come into view, and slideshow photos 2–4 load after the page.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s8">
+      <div class="sec__head"><span class="sec__num">08</span><h2 class="sec__title" id="s8"><span data-l="ja">次に改善したいこと</span><span data-l="en">What I would improve next</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li><strong>正確な内容：</strong>3Dモデルの寸法は写真からの推定です。ホテルから間取り図か実寸をいただいて直します。</li>
+          <li><strong>写真：</strong>今の写真は小さい（600〜1000px）ので、元の高画質な写真をお願いします。360°写真を撮れば、「中に入る」が実写に切り替わる仕組みも用意しています。</li>
+          <li><strong>本番公開：</strong>採用していただけたら、管理画面が使えるサーバーに移し、お問い合わせフォームを本番のメール送信につなぎます。</li>
+        </ul>
+        <ul data-l="en">
+          <li><strong>Exact content:</strong> the 3D sizes are estimated from photos. Get the floor plans or real measurements from the hotel and correct them.</li>
+          <li><strong>Photos:</strong> the current photos are small (600–1000 px), so ask for the originals. If 360° photos are taken, "step inside" switches to the real photo; that is already built in.</li>
+          <li><strong>Launch:</strong> if the hotel says yes, move it to a server with the admin screen and connect the contact form to real email.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="https://kdeelaka.github.io/ubestay-demo/" rel="noopener"><span data-l="ja">デモを見る</span><span data-l="en">View the demo</span></a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Case studies">
+      <a href="../nandemo110/"><span data-l="ja">前の事例</span><span data-l="en">Previous</span><strong>なんでも110番</strong></a>
+      <a href="../line-booking/"><span data-l="ja">次の事例</span><span data-l="en">Next</span><strong data-l="ja">LINE予約アプリ</strong><strong data-l="en">LINE booking app</strong></a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__inner">
+      <a href="../../"><span data-l="ja">ディーラカ トップ</span><span data-l="en">Home</span></a>
+      <a href="../"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="../../profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+      <a href="https://github.com/Kdeelaka" rel="noopener">GitHub</a>
+      <p class="foot__copy">&copy; 2026 Kusal Deelaka</p>
+    </div>
+  </footer>
+  <div class="grain" aria-hidden="true"></div>
+</body>
+</html>

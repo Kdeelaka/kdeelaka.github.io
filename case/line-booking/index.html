@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-title-en="LINE booking app for small shops — Case study | Kusal Deelaka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LINE予約アプリ 制作事例（制作中）｜ディーラカ（Kusal Deelaka）</title>
+  <meta name="description" content="美容室や整体院など、地方の小さなお店のためのLINE予約アプリの制作事例（制作中）。LIFFでの予約、ダブルブッキング防止、無料の応答メッセージを使った予約確認、管理画面。">
+  <meta name="theme-color" content="#0C0517">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://kdeelaka.github.io/case/line-booking/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ディーラカ">
+  <meta property="og:title" content="LINE予約アプリ 制作事例｜ディーラカ">
+  <meta property="og:url" content="https://kdeelaka.github.io/case/line-booking/">
+  <meta property="og:image" content="https://kdeelaka.github.io/assets/og-image.jpg">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <script>(function(){var d=document.documentElement,l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('dk-lang')}catch(e){}l=l==='en'?'en':'ja';d.setAttribute('data-lang',l);d.lang=l})();</script>
+  <link rel="stylesheet" href="../../doc.css">
+  <script defer src="../../doc.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main"><span data-l="ja">本文へ移動</span><span data-l="en">Skip to content</span></a>
+
+  <header class="bar">
+    <a class="bar__brand" href="../../" aria-label="ディーラカ"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M81.95 38.37 A34 34 0 1 1 61.63 18.05" fill="none" stroke="#B18CFF" stroke-width="10" stroke-linecap="round"/><circle cx="74.04" cy="25.96" r="10" fill="#FFB877"/></svg><span>ディーラカ</span></a>
+    <nav class="bar__links" aria-label="Main">
+      <a href="../" aria-current="page"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="../../profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 言語">
+      <a href="?lang=ja" data-set-lang="ja" lang="ja" aria-current="true">JA</a>
+      <a href="?lang=en" data-set-lang="en" lang="en" aria-current="false">EN</a>
+    </div>
+  </header>
+
+  <main class="doc" id="main">
+    <ol class="crumbs">
+      <li><a href="../../">ディーラカ</a></li>
+      <li><a href="../"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a></li>
+      <li aria-current="page"><span data-l="ja">LINE予約アプリ</span><span data-l="en">LINE booking app</span></li>
+    </ol>
+
+    <div class="kicker">
+      <span class="badge badge--wip"><span data-l="ja">制作中</span><span data-l="en">In progress</span></span>
+      <span class="badge"><span data-l="ja">ウェブアプリ</span><span data-l="en">Web app</span></span>
+      <span class="badge"><span data-l="ja">2026年11月〜</span><span data-l="en">Since Nov 2026</span></span>
+    </div>
+
+    <h1 class="title"><span data-l="ja">LINE予約アプリ</span><span data-l="en">LINE booking app</span><small data-l="ja">地方の小さなお店のための予約システム</small><small data-l="en">A booking system for small local shops</small></h1>
+
+    <p class="lead" data-l="ja">美容室、ネイルサロン、整体院、小さな飲食店のための予約システムです。お客様はお店のLINE公式アカウントから予約画面を開き、メニュー・担当者・日時を選んで予約します。お店はWebの管理画面で、日・週のカレンダーで予約を確認します。</p>
+    <p class="lead" data-l="en">A booking system for hair salons, nail salons, clinics and small restaurants. Customers open the booking screen from the shop's LINE Official Account and pick a service, staff member, date and time. The shop sees bookings in a web dashboard with day and week calendars.</p>
+
+    <dl class="facts">
+      <div><dt data-l="ja">状況</dt><dt data-l="en">Status</dt><dd data-l="ja">制作中。デモモードで全画面が動作（未公開）</dd><dd data-l="en">In progress. Every screen works in demo mode (not public yet)</dd></div>
+      <div><dt data-l="ja">担当</dt><dt data-l="en">My role</dt><dd data-l="ja">企画・機能の決定・制作・テスト</dd><dd data-l="en">Idea, features, build, testing</dd></div>
+      <div><dt data-l="ja">対応</dt><dt data-l="en">Works on</dt><dd data-l="ja">LINEアプリ内（スマホ）・PC・日本語／英語</dd><dd data-l="en">Inside LINE (phone), desktop, Japanese / English</dd></div>
+      <div><dt data-l="ja">技術</dt><dt data-l="en">Stack</dt><dd>Next.js · TypeScript · PostgreSQL · LIFF</dd></div>
+    </dl>
+
+    <div class="shots shots--three">
+      <figure class="shot shot--phone"><img src="../../assets/case/line-1-service.webp" width="390" height="780" alt="予約画面：メニューを選ぶ" fetchpriority="high"></figure>
+      <figure class="shot shot--phone"><img src="../../assets/case/line-4-time.webp" width="390" height="780" alt="予約画面：空いている時間だけが並ぶ"></figure>
+      <figure class="shot shot--phone"><img src="../../assets/case/line-6-done.webp" width="390" height="780" alt="予約画面：予約完了"></figure>
+    </div>
+    <p class="note"><span data-l="ja">お客様の予約画面（LINEの中で開く画面）。デモデータで撮影。</span><span data-l="en">The customer booking screen, opened inside LINE. Demo data.</span></p>
+
+    <section class="summary" aria-labelledby="sum-title">
+      <h2 id="sum-title"><span data-l="ja">この事例の要点</span><span data-l="en">In short</span></h2>
+      <p data-l="ja">地方の小さなお店は、電話やメモで予約を受けていて、ダブルブッキングや確認の手間が起きがちです。一方で、お客様の多くは毎日LINEを使っています。そこで、LINEの中で予約できて、お店は管理画面で確認できるシステムを作っています。いちばん大切な「同じ時間に二重に予約が入らない」ことは、アプリのチェックに加えて、データベースの制約でも守っています。同時に8件の予約を送るテストで、成功するのは1件だけです。予約確認は無料の「応答メッセージ」で送り、お店のLINEの費用を抑えます。現在はデモモードで全画面が動きます。次は、本物のLINEアカウントにつないで公開することです。</p>
+      <p data-l="en">Small local shops often take bookings by phone and on paper, which leads to double bookings and extra work. Meanwhile, most customers use LINE every day. So I am building a system where customers book inside LINE and the shop checks everything in a dashboard. The most important rule, "never two bookings at the same time", is enforced by the app and again by a database constraint: in a test that sends 8 bookings at once, exactly one succeeds. Confirmations go out as free reply messages, keeping the shop's LINE costs down. Every screen works in demo mode today. Next: connect a real LINE account and put it online.</p>
+    </section>
+
+    <section class="sec" aria-labelledby="s1">
+      <div class="sec__head"><span class="sec__num">01</span><h2 class="sec__title" id="s1"><span data-l="ja">課題</span><span data-l="en">The problem</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>電話とメモの予約では、ダブルブッキングや聞き間違いが起きる。施術中は電話に出られない。</li>
+          <li>大手の予約サービスは、地方の小さなお店には機能が多すぎたり、費用が合わなかったりする。</li>
+          <li>新しいアプリを入れてもらうのは大変。お客様がすでに使っているLINEで完結させたい。</li>
+        </ul>
+        <ul data-l="en">
+          <li>With phone and paper bookings, double bookings and mistakes happen, and staff can't answer the phone during a treatment.</li>
+          <li>Big booking services can have too many features or cost too much for a small local shop.</li>
+          <li>Asking customers to install a new app is hard. It should all happen in LINE, which they already use.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s2">
+      <div class="sec__head"><span class="sec__num">02</span><h2 class="sec__title" id="s2"><span data-l="ja">対象ユーザー</span><span data-l="en">Who it is for</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li><strong>お店：</strong>スタッフ数人の美容室、ネイルサロン、整体院、小さな飲食店。パソコンが得意でなくても使えること。</li>
+          <li><strong>お客様：</strong>スマートフォンでLINEを使う人。パスワードを作らずに、LINEのログインだけで予約できます。</li>
+        </ul>
+        <ul data-l="en">
+          <li><strong>Shops:</strong> salons, clinics and small restaurants with a few staff. It must be easy for people who aren't good with computers.</li>
+          <li><strong>Customers:</strong> people who use LINE on a phone. They book with LINE Login, with no password to create.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s3">
+      <div class="sec__head"><span class="sec__num">03</span><h2 class="sec__title" id="s3"><span data-l="ja">画面の流れと設計</span><span data-l="en">Flow and design</span></h2></div>
+      <div class="sec__body">
+        <h3><span data-l="ja">予約の流れ</span><span data-l="en">Booking flow</span></h3>
+        <div class="wire">
+          <div class="wire__box"><span data-l="ja">LINEのトーク画面 → 予約画面を開く</span><span data-l="en">LINE chat → open the booking screen</span></div>
+          <div class="wire__box wire__box--key"><span data-l="ja">メニュー → 担当者（指名なしも可）→ 日にち → 時間 → 確認</span><span data-l="en">Service → staff (or no preference) → date → time → confirm</span></div>
+          <div class="wire__box"><span data-l="ja">トークに「予約しました #A1B2C3」をお客様の名前で送る</span><span data-l="en">"予約しました #A1B2C3" is posted to the chat as the customer</span></div>
+          <div class="wire__box wire__box--cta"><span data-l="ja">お店から予約確認が届く（無料の応答メッセージ）</span><span data-l="en">The shop replies with the confirmation (free reply message)</span></div>
+          <div class="wire__box"><span data-l="ja">前日にリマインダー（お店ごとにオン／オフ）</span><span data-l="en">Reminder the day before (each shop can turn it off)</span></div>
+        </div>
+        <h3><span data-l="ja">お店の管理画面</span><span data-l="en">Shop dashboard</span></h3>
+        <ul data-l="ja">
+          <li>日表示（スタッフごとの列）と週表示のカレンダー。予約の変更・キャンセルはお客様にLINEで通知</li>
+          <li>電話・来店の予約の手入力と、休憩や研修の時間のブロック。LINEの予約と同じルールで重なりを防ぎます</li>
+          <li>顧客カルテ（来店回数、累計金額、お店だけのメモ）と月次レポート（売上、キャンセル率、スタッフ別の稼働率など）</li>
+          <li>メニュー・スタッフ・営業時間・休業日の設定、メッセージ履歴と今月のプッシュ通数</li>
+        </ul>
+        <ul data-l="en">
+          <li>Day view (one column per staff member) and week view. Moving or cancelling a booking tells the customer in LINE</li>
+          <li>Phone and walk-in bookings entered by the shop, and blocked time for breaks or training, with the same no-overlap rule as LINE bookings</li>
+          <li>Customer records (visits, total spent, private notes) and a monthly report (sales, cancellation rate, staff utilisation and more)</li>
+          <li>Settings for services, staff, opening hours and days off; message log with this month's push count</li>
+        </ul>
+        <div class="shots shots--wide">
+          <figure class="shot"><img src="../../assets/case/line-dashboard-day.webp" width="1100" height="739" alt="管理画面の日表示。スタッフ3人の列に予約と休憩のブロックが並ぶ" loading="lazy"></figure>
+        </div>
+        <div class="shots shots--pair">
+          <figure class="shot"><img src="../../assets/case/line-dashboard-report.webp" width="1100" height="978" alt="月次レポート。予約数、売上、平均単価、キャンセル率など" loading="lazy"></figure>
+          <figure class="shot"><img src="../../assets/case/line-dashboard-customers.webp" width="1100" height="739" alt="顧客カルテの一覧。来店回数、累計金額、最終来店日" loading="lazy"></figure>
+        </div>
+        <p class="note"><span data-l="ja">管理画面（日表示・月次レポート・顧客カルテ）。名前はすべて架空のデモデータです。</span><span data-l="en">Dashboard: day view, monthly report, customer records. All names are made-up demo data.</span></p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s4">
+      <div class="sec__head"><span class="sec__num">04</span><h2 class="sec__title" id="s4"><span data-l="ja">主な判断</span><span data-l="en">Key decisions</span></h2></div>
+      <div class="sec__body">
+        <div class="decisions">
+          <div class="decision">
+            <h3><span data-l="ja">ダブルブッキングはデータベースでも防ぐ</span><span data-l="en">The database also blocks double bookings</span></h3>
+            <p data-l="ja">2人のお客様が同じ瞬間に予約ボタンを押すと、アプリのチェックは両方とも通ってしまいます。PostgreSQL の排他制約で「同じスタッフの時間帯の重なり」を禁止し、2件目はデータベースが受け付けません。LINEの予約、電話の予約、時間のブロックを1つの表にまとめたので、同じルールで3つとも守れます。</p>
+            <p data-l="en">If two customers press "book" at the same moment, both app checks pass. A PostgreSQL exclusion constraint forbids overlapping times for the same staff member, so the database refuses the second one. LINE bookings, phone bookings and blocked time share one table, so one rule covers all three.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">予約確認は無料の応答メッセージで</span><span data-l="en">Confirmations as free reply messages</span></h3>
+            <p data-l="ja">LINE公式アカウントのプッシュメッセージは、月の無料通数を使います。予約完了時にお客様の名前で「予約しました」をトークに送ると、お店はその返信として確認を送れるので無料です。お客様の操作がない前日のリマインダーだけがプッシュになります。</p>
+            <p data-l="en">Push messages from a LINE Official Account use up the monthly quota. When a booking is done, the screen posts "予約しました" to the chat as the customer; the shop answers that as a reply, which is free. Only the day-before reminder, with no customer action to reply to, is a push.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">ブラウザから届くユーザーIDは信用しない</span><span data-l="en">Never trust a user ID from the browser</span></h3>
+            <p data-l="ja">予約画面はLINEのIDトークンをサーバーに送り、サーバーがLINEの確認用の窓口でトークンを確かめてからユーザーを特定します。LINEから届くWebhookも、署名を確かめてから処理します。お店のLINEの鍵は暗号化して保存しています。</p>
+            <p data-l="en">The booking screen sends LINE's ID token to the server, and the server checks it with LINE's verify endpoint before trusting who the user is. Webhooks from LINE are processed only after the signature is checked. Each shop's LINE keys are stored encrypted.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">本物のLINEなしで試せるデモモード</span><span data-l="en">A demo mode without real LINE</span></h3>
+            <p data-l="ja">架空のLINEユーザーでログインし、メッセージは送らずに履歴に記録します。お店の方にも、面接でも、アカウントを作らずに全画面を見せられます。</p>
+            <p data-l="en">A made-up LINE user signs in, and messages are logged instead of sent. Shops and interviewers can see every screen without creating any account.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s5">
+      <div class="sec__head"><span class="sec__num">05</span><h2 class="sec__title" id="s5"><span data-l="ja">使った技術</span><span data-l="en">Technology</span></h2></div>
+      <div class="sec__body">
+        <ul class="tags">
+          <li>Next.js (App Router)</li>
+          <li>TypeScript</li>
+          <li>PostgreSQL</li>
+          <li>Drizzle ORM</li>
+          <li>zod</li>
+          <li>Tailwind CSS</li>
+          <li>LIFF</li>
+          <li>LINE Messaging API</li>
+          <li>Vitest</li>
+          <li>Playwright</li>
+        </ul>
+        <p data-l="ja">空き時間の計算と月次レポートは、データベースを使わない関数にして、単体テストで確かめています。予約からメッセージ履歴までの流れは、ブラウザを動かすテスト（Playwright）で確認しています。スマホ幅（375px）で横スクロールが出ないことも自動でチェックします。</p>
+        <p data-l="en">Slot calculation and the monthly report are plain functions with no database, checked by unit tests. The flow from booking to message log is checked by browser tests (Playwright), including a check that there is no sideways scroll at 375 px.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s6">
+      <div class="sec__head"><span class="sec__num">06</span><h2 class="sec__title" id="s6"><span data-l="ja">担当範囲</span><span data-l="en">My role</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>企画：地方の小さなお店向けの、LINEで完結する予約ツールというアイデアと、必要な機能の決定</li>
+          <li>制作とテスト、デモモードでの動作確認</li>
+          <li>お客様が自分の予約を確認・キャンセルする画面と、メニュー設定の入力チェックは、いま自分で実装しています</li>
+        </ul>
+        <ul data-l="en">
+          <li>The idea, a LINE-only booking tool for small local shops, and deciding the features</li>
+          <li>Building, testing and checking everything in demo mode</li>
+          <li>I am now implementing the customer "my bookings / cancel" screen and the validation for the services form myself</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s7">
+      <div class="sec__head"><span class="sec__num">07</span><h2 class="sec__title" id="s7"><span data-l="ja">結果（いまの状態）</span><span data-l="en">Results so far</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>予約から管理画面、メッセージ履歴まで、デモモードで一通り動きます。</li>
+          <li>同時に8件の予約を送るテストで、成功するのは1件だけ。ダブルブッキングが起きないことを確かめました。</li>
+          <li>まだ公開していないため、Lighthouse の計測とお店での利用はこれからです。</li>
+        </ul>
+        <ul data-l="en">
+          <li>The whole flow, from booking to dashboard to message log, works in demo mode.</li>
+          <li>A test sends 8 bookings at the same moment, and exactly one succeeds: no double booking.</li>
+          <li>It isn't online yet, so Lighthouse measurement and use in a real shop are still to come.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s8">
+      <div class="sec__head"><span class="sec__num">08</span><h2 class="sec__title" id="s8"><span data-l="ja">次にやること</span><span data-l="en">What comes next</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li><strong>公開：</strong>本物のLINE公式アカウントにつなぎ、誰でも試せるデモを公開する。</li>
+          <li><strong>お店の声：</strong>近くのお店に実際に使ってもらい、必要な機能を確かめる。</li>
+          <li><strong>機能：</strong>スタッフごとの得意メニューとシフトを登録できるようにする。</li>
+        </ul>
+        <ul data-l="en">
+          <li><strong>Go live:</strong> connect a real LINE Official Account and publish a demo anyone can try.</li>
+          <li><strong>Shop feedback:</strong> have a local shop use it, and confirm which features matter.</li>
+          <li><strong>Features:</strong> let shops set each staff member's services and shifts.</li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Case studies">
+      <a href="../ubestay/"><span data-l="ja">前の事例</span><span data-l="en">Previous</span><strong data-l="ja">エポカベース宇部 提案サイト</strong><strong data-l="en">Epoca Base Ube proposal site</strong></a>
+      <a href="../shijima/"><span data-l="ja">次の事例</span><span data-l="en">Next</span><strong>湯宿 しじま</strong></a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__inner">
+      <a href="../../"><span data-l="ja">ディーラカ トップ</span><span data-l="en">Home</span></a>
+      <a href="../"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="../../profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+      <a href="https://github.com/Kdeelaka" rel="noopener">GitHub</a>
+      <p class="foot__copy">&copy; 2026 Kusal Deelaka</p>
+    </div>
+  </footer>
+  <div class="grain" aria-hidden="true"></div>
+</body>
+</html>

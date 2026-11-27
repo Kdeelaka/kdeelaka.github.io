@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-title-en="Nandemo 110 (handyman website) — Case study | Kusal Deelaka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>なんでも110番 制作事例｜ディーラカ（Kusal Deelaka）</title>
+  <meta name="description" content="山口県宇部市の便利屋・害獣駆除「なんでも110番」のウェブサイト制作事例。課題、構成、設計の判断、技術、担当範囲、Lighthouse の計測結果と次の改善点をまとめました。">
+  <meta name="theme-color" content="#0C0517">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://kdeelaka.github.io/case/nandemo110/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ディーラカ">
+  <meta property="og:title" content="なんでも110番 制作事例｜ディーラカ">
+  <meta property="og:url" content="https://kdeelaka.github.io/case/nandemo110/">
+  <meta property="og:image" content="https://kdeelaka.github.io/assets/og-image.jpg">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <script>(function(){var d=document.documentElement,l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('dk-lang')}catch(e){}l=l==='en'?'en':'ja';d.setAttribute('data-lang',l);d.lang=l})();</script>
+  <link rel="stylesheet" href="../../doc.css">
+  <script defer src="../../doc.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main"><span data-l="ja">本文へ移動</span><span data-l="en">Skip to content</span></a>
+
+  <header class="bar">
+    <a class="bar__brand" href="../../" aria-label="ディーラカ"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M81.95 38.37 A34 34 0 1 1 61.63 18.05" fill="none" stroke="#B18CFF" stroke-width="10" stroke-linecap="round"/><circle cx="74.04" cy="25.96" r="10" fill="#FFB877"/></svg><span>ディーラカ</span></a>
+    <nav class="bar__links" aria-label="Main">
+      <a href="../" aria-current="page"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="../../profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 言語">
+      <a href="?lang=ja" data-set-lang="ja" lang="ja" aria-current="true">JA</a>
+      <a href="?lang=en" data-set-lang="en" lang="en" aria-current="false">EN</a>
+    </div>
+  </header>
+
+  <main class="doc" id="main">
+    <ol class="crumbs">
+      <li><a href="../../">ディーラカ</a></li>
+      <li><a href="../"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a></li>
+      <li aria-current="page"><span data-l="ja">なんでも110番</span><span data-l="en">Nandemo 110</span></li>
+    </ol>
+
+    <div class="kicker">
+      <span class="badge badge--real"><span data-l="ja">実案件</span><span data-l="en">Client work</span></span>
+      <span class="badge"><span data-l="ja">ウェブサイト制作</span><span data-l="en">Website</span></span>
+      <span class="badge"><span data-l="ja">2026年</span><span data-l="en">2026</span></span>
+    </div>
+
+    <h1 class="title">なんでも110番<small data-l="ja">便利屋・害獣駆除のウェブサイト</small><small data-l="en">Website for a handyman and pest-control business</small></h1>
+
+    <p class="lead" data-l="ja">山口県宇部市を拠点に、家の片付けから車のこと、害獣駆除まで幅広く請け負うお店のサイトです。サービスの数が多くても迷わず探せて、どのページからもすぐに電話・LINEで相談できることを目指しました。</p>
+    <p class="lead" data-l="en">A website for a business in Ube, Yamaguchi, that does everything from clearing out houses to car services and pest control. The goal: even with many services, visitors find the right one quickly and can call or message on LINE from any page.</p>
+
+    <dl class="facts">
+      <div><dt data-l="ja">種別</dt><dt data-l="en">Type</dt><dd data-l="ja">実案件（お客様のサイト）</dd><dd data-l="en">Real client project</dd></div>
+      <div><dt data-l="ja">規模</dt><dt data-l="en">Size</dt><dd data-l="ja">全10ページ（日本語）</dd><dd data-l="en">10 pages, Japanese</dd></div>
+      <div><dt data-l="ja">担当</dt><dt data-l="en">My role</dt><dd data-l="ja">構成・デザイン・制作・公開作業</dd><dd data-l="en">Structure, design, build, launch</dd></div>
+      <div><dt data-l="ja">公開状況</dt><dt data-l="en">Status</dt><dd data-l="ja">現在は一時停止中（2026年11月27日 確認）</dd><dd data-l="en">Currently paused (checked 27 Nov 2026)</dd></div>
+    </dl>
+
+    <div class="shots">
+      <figure class="shot"><img src="../../assets/case/nandemo-pc.webp" width="720" height="450" alt="なんでも110番 トップページ（パソコン）。大きなキャッチコピー「暮らしのお困りごと何でも解決します！」と、電話・LINEの相談ボタン" fetchpriority="high"></figure>
+      <figure class="shot shot--phone"><img src="../../assets/case/nandemo-sp.webp" width="360" height="720" alt="なんでも110番 トップページ（スマートフォン）。画面の下に「電話で相談」「LINEで相談」のボタンが固定されている"></figure>
+    </div>
+    <p class="note"><span data-l="ja">公開時のスクリーンショット。電話番号はぼかしています。</span><span data-l="en">Screenshots from launch. The phone number is blurred.</span></p>
+
+    <section class="summary" aria-labelledby="sum-title">
+      <h2 id="sum-title"><span data-l="ja">この事例の要点</span><span data-l="en">In short</span></h2>
+      <p data-l="ja">サービスの種類が多い便利屋さんのサイトです。課題は、訪れた人が自分の困りごとに合うサービスをすぐ見つけられず、見つけても連絡までに手間がかかることでした。そこでサービスを「便利屋」「車」「害獣駆除」の入口に分けてページを作り、すべてのページに電話とLINEの導線を置きました。スマートフォンでは画面下に常に表示しています。Lighthouse では SEO 100（モバイル・PC）、アクセシビリティ 100（PC）を計測しました。一方、表示速度はモバイル 38 と低く、動画と画像の軽量化が次の課題です。</p>
+      <p data-l="en">A site for a handyman business with many services. The problem: visitors couldn't quickly find the service that matched their problem, and contacting the business took too many steps. I split the services into three entry points (handyman, cars, pest control), each with its own pages, and put phone and LINE buttons on every page, fixed to the bottom of the screen on phones. Lighthouse: SEO 100 on mobile and desktop, Accessibility 100 on desktop. Performance on mobile was only 38, so making the video and images lighter is the next job.</p>
+    </section>
+
+    <section class="sec" aria-labelledby="s1">
+      <div class="sec__head"><span class="sec__num">01</span><h2 class="sec__title" id="s1"><span data-l="ja">課題</span><span data-l="en">The problem</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>便利屋は「何を頼めるのか」が伝わりにくい仕事です。家の片付け、車、害獣駆除と幅が広いほど、1ページに並べると探しにくくなります。</li>
+          <li>困っている人は急いでいます。天井裏の物音や車のトラブルで検索した人が、すぐ連絡できなければ、別のお店に電話してしまいます。</li>
+          <li>料金の目安と対応エリアが分からないと、問い合わせをためらいます。</li>
+        </ul>
+        <ul data-l="en">
+          <li>For a handyman business, it is hard to show <em>what</em> you can ask for. The wider the range (house clearing, cars, pest control), the harder it is to find anything on one long page.</li>
+          <li>People with a problem are in a hurry. If someone searching about noises in the attic can't contact the business right away, they call a competitor.</li>
+          <li>Without a price guide and a service area, people hesitate to get in touch.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s2">
+      <div class="sec__head"><span class="sec__num">02</span><h2 class="sec__title" id="s2"><span data-l="ja">対象ユーザー</span><span data-l="en">Who it is for</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>宇部市を中心に、山口県と北九州市で暮らす人</li>
+          <li>スマートフォンで「宇部市 害獣駆除」のように検索して、今すぐ頼めるお店を探している人</li>
+          <li>電話のほうが安心な人と、LINEで気軽に聞きたい人の両方</li>
+        </ul>
+        <ul data-l="en">
+          <li>People living in and around Ube, across Yamaguchi Prefecture and Kitakyushu</li>
+          <li>People searching on a phone for something like "pest control Ube" who want help now</li>
+          <li>Both people who prefer to phone and people who would rather ask on LINE</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s3">
+      <div class="sec__head"><span class="sec__num">03</span><h2 class="sec__title" id="s3"><span data-l="ja">構成と設計の流れ</span><span data-l="en">Structure and process</span></h2></div>
+      <div class="sec__body">
+        <ol data-l="ja">
+          <li>お店の情報（サービス、料金、エリア、よくある質問）を整理し、全10ページの構成を決める</li>
+          <li>サービスを「便利屋」「車」「害獣駆除」の3つの入口に分ける</li>
+          <li>どのページにも同じ相談の導線（電話・LINE）を置く</li>
+          <li>検索で見つかるように、ページごとのタイトルと説明文、お店の情報を Google が読める形（構造化データ）で入れる</li>
+          <li>公開後に Lighthouse で品質を計測する</li>
+        </ol>
+        <ol data-l="en">
+          <li>Organise the business information (services, prices, area, FAQ) and plan ten pages</li>
+          <li>Split the services into three entry points: handyman, cars, pest control</li>
+          <li>Put the same contact path (phone and LINE) on every page</li>
+          <li>For search: a title and description for every page, and the business details as structured data Google can read</li>
+          <li>Measure quality with Lighthouse after launch</li>
+        </ol>
+        <h3><span data-l="ja">トップページの構成図</span><span data-l="en">Home page wireframe</span></h3>
+        <div class="wire--pair">
+          <div class="wire" aria-label="パソコン">
+            <span class="wire__label">PC</span>
+            <div class="wire__box"><span data-l="ja">ヘッダー：メニュー ／ 電話番号 ／ LINE相談</span><span data-l="en">Header: menu / phone / LINE</span></div>
+            <div class="wire__box wire__box--key"><span data-l="ja">キャッチコピー ＋ 電話番号 ＋ LINEボタン</span><span data-l="en">Headline + phone + LINE button</span></div>
+            <div class="wire__box"><span data-l="ja">安心ポイント：出張費・見積り無料、最短即日</span><span data-l="en">Reassurance: free visit and quote, same-day</span></div>
+            <div class="wire__box"><span data-l="ja">サービス：便利屋 ／ 車 ／ 害獣駆除</span><span data-l="en">Services: handyman / cars / pest control</span></div>
+            <div class="wire__box"><span data-l="ja">選ばれる理由 → ご依頼の流れ → 対応エリア → よくある質問</span><span data-l="en">Why us → how it works → area → FAQ</span></div>
+            <div class="wire__box wire__box--cta"><span data-l="ja">相談する（電話・LINE）</span><span data-l="en">Contact (phone, LINE)</span></div>
+          </div>
+          <div class="wire" aria-label="スマートフォン">
+            <span class="wire__label" data-l="ja">スマートフォン</span><span class="wire__label" data-l="en">Phone</span>
+            <div class="wire__box"><span data-l="ja">ロゴ ／ メニュー</span><span data-l="en">Logo / menu</span></div>
+            <div class="wire__box wire__box--key"><span data-l="ja">キャッチコピー ＋ 大きな電話番号</span><span data-l="en">Headline + large phone number</span></div>
+            <div class="wire__box"><span data-l="ja">LINEで相談 ／ サービス一覧へ</span><span data-l="en">Ask on LINE / see services</span></div>
+            <div class="wire__box"><span data-l="ja">サービス・選ばれる理由・エリア・質問</span><span data-l="en">Services, why us, area, FAQ</span></div>
+            <div class="wire__box wire__box--cta"><span data-l="ja">画面下に固定：電話で相談 ／ LINEで相談</span><span data-l="en">Fixed at the bottom: call / LINE</span></div>
+          </div>
+        </div>
+        <p class="note"><span data-l="ja">公開したサイトをもとに整理した図です。</span><span data-l="en">Drawn from the finished site.</span></p>
+        <div class="shots shots--pair">
+          <figure class="shot"><img src="../../assets/case/nandemo-gaiju.webp" width="720" height="450" alt="害獣駆除のページ。「天井裏の物音、放置していませんか？」という見出し" loading="lazy"></figure>
+          <figure class="shot"><img src="../../assets/case/nandemo-kuruma.webp" width="720" height="450" alt="車のサービスのページ。「車のことも、なんでも110番。」という見出し" loading="lazy"></figure>
+        </div>
+        <p class="note"><span data-l="ja">サービスごとの入口ページ（害獣駆除・車）。</span><span data-l="en">Entry pages for each service (pest control, cars).</span></p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s4">
+      <div class="sec__head"><span class="sec__num">04</span><h2 class="sec__title" id="s4"><span data-l="ja">主な判断</span><span data-l="en">Key decisions</span></h2></div>
+      <div class="sec__body">
+        <div class="decisions">
+          <div class="decision">
+            <h3><span data-l="ja">サービスごとにページを分ける</span><span data-l="en">One page per service group</span></h3>
+            <p data-l="ja">害獣駆除と車のサービスは専用ページにしました。検索した人がそのページに直接たどり着き、関係のない情報で迷いません。害獣駆除のページには、動物の種類、被害のサイン、侵入口、料金の目安をまとめています。</p>
+            <p data-l="en">Pest control and car services have their own pages. Someone who searches lands right there and isn't distracted by unrelated services. The pest-control page covers the animals, warning signs, entry points and price guide.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">電話とLINE、両方の入口を常に見せる</span><span data-l="en">Phone and LINE, always visible</span></h3>
+            <p data-l="ja">電話番号はヘッダーとファーストビューに大きく置きました。スマートフォンでは「電話で相談」「LINEで相談」を画面下に固定し、どこまでスクロールしてもすぐ連絡できます。</p>
+            <p data-l="en">The phone number is large in the header and the first view. On phones, "call" and "ask on LINE" are fixed to the bottom of the screen, so contacting is one tap away at any point.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">不安を先に消す</span><span data-l="en">Answer the worries first</span></h3>
+            <p data-l="ja">「24時間受付・年中無休」「出張費・見積り無料」をファーストビューに入れました。時間と費用の不安がなくなれば、連絡しやすくなります。</p>
+            <p data-l="en">"Open 24 hours, every day" and "free visit and quote" are in the first view. Once the worries about time and cost are gone, it is easier to make the call.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">データベースを使わない静的サイト</span><span data-l="en">A static site, no database</span></h3>
+            <p data-l="ja">ページの文章とお店の情報を1つのファイルにまとめ、そこから全ページを書き出す仕組みにしました。表示が速く、サーバーの管理が少なく、レンタルサーバーにそのまま置けます。</p>
+            <p data-l="en">All wording and business details live in one file, and a build script writes out every page from it. The result is fast, needs little server upkeep, and runs on ordinary shared hosting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s5">
+      <div class="sec__head"><span class="sec__num">05</span><h2 class="sec__title" id="s5"><span data-l="ja">使った技術</span><span data-l="en">Technology</span></h2></div>
+      <div class="sec__body">
+        <ul class="tags">
+          <li>HTML / CSS / JavaScript</li>
+          <li data-l="ja">Node.js のビルドスクリプト（静的サイト生成）</li><li data-l="en">Node.js build script (static site)</li>
+          <li data-l="ja">構造化データ（LocalBusiness・FAQ・パンくず）</li><li data-l="en">Structured data (LocalBusiness, FAQ, breadcrumbs)</li>
+          <li data-l="ja">日本語フォントのサブセット化</li><li data-l="en">Japanese font subsetting</li>
+          <li data-l="ja">BudouX（日本語の改行）</li><li data-l="en">BudouX (Japanese line breaks)</li>
+          <li data-l="ja">スクロール連動の動画</li><li data-l="en">Scroll-linked video</li>
+          <li>sitemap.xml / .htaccess</li>
+          <li data-l="ja">レンタルサーバー（cPanel）</li><li data-l="en">Shared hosting (cPanel)</li>
+        </ul>
+        <p data-l="ja">データ節約モードの端末や、動きを減らす設定の端末では、動画のかわりに静止画を表示します。</p>
+        <p data-l="en">Phones with data saving on, and visitors who turn off animations, see a still image instead of the video.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s6">
+      <div class="sec__head"><span class="sec__num">06</span><h2 class="sec__title" id="s6"><span data-l="ja">担当範囲</span><span data-l="en">My role</span></h2></div>
+      <div class="sec__body">
+        <p data-l="ja">ひとりで担当しました。お店の情報の整理、ページ構成、デザイン、制作、検索対策の設定、サーバーへの公開作業まで行いました。写真は素材サイトの画像を使い、サイト上に「写真はイメージです」と明記しています。</p>
+        <p data-l="en">I worked on it alone: organising the business information, page structure, design, build, search setup, and uploading it to the server. The photos are stock images, and the site says so.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s7">
+      <div class="sec__head"><span class="sec__num">07</span><h2 class="sec__title" id="s7"><span data-l="ja">結果</span><span data-l="en">Results</span></h2></div>
+      <div class="sec__body">
+        <table class="scores">
+          <caption class="vh"><span data-l="ja">Lighthouse スコア（2026年11月7日 計測）</span><span data-l="en">Lighthouse scores, measured 7 Nov 2026</span></caption>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Performance</th><th scope="col">Accessibility</th><th scope="col">Best Practices</th><th scope="col">SEO</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><span data-l="ja">モバイル</span><span data-l="en">Mobile</span></th><td><b class="s-low">38</b></td><td><b class="s-good">96</b></td><td><b class="s-good">96</b></td><td><b class="s-good">100</b></td></tr>
+            <tr><th scope="row">PC</th><td><b class="s-mid">57</b></td><td><b class="s-good">100</b></td><td><b class="s-good">96</b></td><td><b class="s-good">100</b></td></tr>
+          </tbody>
+        </table>
+        <p class="note"><span data-l="ja">Lighthouse による計測（2026年11月7日、公開中のサイト、100点満点）。</span><span data-l="en">Measured with Lighthouse on the live site, 7 November 2026 (out of 100).</span></p>
+        <p data-l="ja">SEO とアクセシビリティは高い点数でした。一方で、表示速度（Performance）は低い結果です。主な原因は、トップページのスクロール連動動画と写真の重さだと考えています。</p>
+        <p data-l="en">SEO and Accessibility scored high. Performance did not. I believe the main causes are the scroll-linked video on the home page and the weight of the photos.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s8">
+      <div class="sec__head"><span class="sec__num">08</span><h2 class="sec__title" id="s8"><span data-l="ja">次に改善したいこと</span><span data-l="en">What I would improve next</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li><strong>表示速度：</strong>動画はファーストビューの静止画を先に出し、読み込みを後回しにする。写真のサイズを画面幅に合わせて出し分ける。</li>
+          <li><strong>写真：</strong>素材写真を、スタッフや作業車、実際の施工の写真に替える。お店の信頼につながります。</li>
+          <li><strong>計測：</strong>Google ビジネスプロフィールと Search Console を設定し、検索からの問い合わせ数を見られるようにする。</li>
+        </ul>
+        <ul data-l="en">
+          <li><strong>Speed:</strong> show a still image first and load the video later; serve photos sized to the screen.</li>
+          <li><strong>Photos:</strong> replace the stock photos with real ones of the staff, the van and finished jobs, which builds trust.</li>
+          <li><strong>Measurement:</strong> set up Google Business Profile and Search Console, so enquiries from search can be counted.</li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Case studies">
+      <a href="../ubestay/"><span data-l="ja">次の事例</span><span data-l="en">Next</span><strong data-l="ja">エポカベース宇部 提案サイト</strong><strong data-l="en">Epoca Base Ube proposal site</strong></a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__inner">
+      <a href="../../"><span data-l="ja">ディーラカ トップ</span><span data-l="en">Home</span></a>
+      <a href="../"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="../../profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+      <a href="https://github.com/Kdeelaka" rel="noopener">GitHub</a>
+      <p class="foot__copy">&copy; 2026 Kusal Deelaka</p>
+    </div>
+  </footer>
+  <div class="grain" aria-hidden="true"></div>
+</body>
+</html>

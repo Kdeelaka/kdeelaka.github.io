@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-title-en="Yuyado Shijima (concept hot-spring inn site) — Case study | Kusal Deelaka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>湯宿 しじま 制作事例（コンセプト作品）｜ディーラカ（Kusal Deelaka）</title>
+  <meta name="description" content="架空の温泉宿「湯宿 しじま」のコンセプトサイトの制作事例。スクロールで庭から露天風呂まで3Dで歩けるサイトの、ねらい、設計の判断、技術、Lighthouse の結果と次の改善点。">
+  <meta name="theme-color" content="#0C0517">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://kdeelaka.github.io/case/shijima/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ディーラカ">
+  <meta property="og:title" content="湯宿 しじま 制作事例｜ディーラカ">
+  <meta property="og:url" content="https://kdeelaka.github.io/case/shijima/">
+  <meta property="og:image" content="https://kdeelaka.github.io/assets/og-image.jpg">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <script>(function(){var d=document.documentElement,l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('dk-lang')}catch(e){}l=l==='en'?'en':'ja';d.setAttribute('data-lang',l);d.lang=l})();</script>
+  <link rel="stylesheet" href="../../doc.css">
+  <script defer src="../../doc.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main"><span data-l="ja">本文へ移動</span><span data-l="en">Skip to content</span></a>
+
+  <header class="bar">
+    <a class="bar__brand" href="../../" aria-label="ディーラカ"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M81.95 38.37 A34 34 0 1 1 61.63 18.05" fill="none" stroke="#B18CFF" stroke-width="10" stroke-linecap="round"/><circle cx="74.04" cy="25.96" r="10" fill="#FFB877"/></svg><span>ディーラカ</span></a>
+    <nav class="bar__links" aria-label="Main">
+      <a href="../" aria-current="page"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="../../profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 言語">
+      <a href="?lang=ja" data-set-lang="ja" lang="ja" aria-current="true">JA</a>
+      <a href="?lang=en" data-set-lang="en" lang="en" aria-current="false">EN</a>
+    </div>
+  </header>
+
+  <main class="doc" id="main">
+    <ol class="crumbs">
+      <li><a href="../../">ディーラカ</a></li>
+      <li><a href="../"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a></li>
+      <li aria-current="page"><span data-l="ja">湯宿 しじま</span><span data-l="en">Yuyado Shijima</span></li>
+    </ol>
+
+    <div class="kicker">
+      <span class="badge"><span data-l="ja">コンセプト作品（架空の宿）</span><span data-l="en">Concept work (fictional inn)</span></span>
+      <span class="badge">WebGL2</span>
+      <span class="badge"><span data-l="ja">2026年11月</span><span data-l="en">Nov 2026</span></span>
+    </div>
+
+    <h1 class="title">湯宿 しじま<small data-l="ja">架空の温泉宿のためのコンセプトサイト</small><small data-l="en">A concept site for a fictional hot-spring inn</small></h1>
+
+    <p class="lead" data-l="ja">お客様からの依頼ではなく、表現の幅を見ていただくために作ったコンセプト作品です。宿の名前、場所、料金はすべて架空で、サイトにもそう書いています。スクロールすると障子がひらき、庭を通って露天風呂まで3Dで歩けます。</p>
+    <p class="lead" data-l="en">Not a client project: a concept piece made to show what is possible. The inn's name, place and prices are all invented, and the site says so. As you scroll, the shoji slides open and you walk through the garden to the open-air bath in 3D.</p>
+
+    <dl class="facts">
+      <div><dt data-l="ja">種別</dt><dt data-l="en">Type</dt><dd data-l="ja">コンセプト作品（架空）</dd><dd data-l="en">Concept work (fictional)</dd></div>
+      <div><dt data-l="ja">担当</dt><dt data-l="en">My role</dt><dd data-l="ja">企画・デザイン・3D表現・制作</dd><dd data-l="en">Concept, design, 3D, build</dd></div>
+      <div><dt data-l="ja">技術</dt><dt data-l="en">Stack</dt><dd data-l="ja">WebGL2（ライブラリなし）・GSAP</dd><dd data-l="en">WebGL2 (no 3D library), GSAP</dd></div>
+      <div><dt data-l="ja">サイト</dt><dt data-l="en">Site</dt><dd><a href="../../works/ryokan/">kdeelaka.github.io/works/ryokan/</a></dd></div>
+    </dl>
+
+    <div class="shots">
+      <figure class="shot"><img src="../../assets/works/ryokan/pc-thumb.webp" width="720" height="450" alt="湯宿 しじま トップ。夜の庭と、灯りのともる和室。縦書きのコピー「おかえりなさいと、灯りが待つ。」" fetchpriority="high"></figure>
+      <figure class="shot shot--phone"><img src="../../assets/works/ryokan/sp-thumb.webp" width="360" height="720" alt="湯宿 しじま（スマートフォン）"></figure>
+    </div>
+
+    <section class="summary" aria-labelledby="sum-title">
+      <h2 id="sum-title"><span data-l="ja">この事例の要点</span><span data-l="en">In short</span></h2>
+      <p data-l="ja">宿のサイトは、写真と料金表が並ぶ形になりがちです。この作品では「料金を読む前に、泊まる気分を感じてもらう」ことを目標にしました。3Dの和室と庭をブラウザの中で描き、スクロールに合わせてカメラが進みます。春夏秋冬を切り替えると、光、木々、客室の写真、献立まで季節に合わせて変わります。スマートフォンでは描く量を減らし、動きを減らす設定の人や、3Dが使えない端末でも内容は読めます。一方で表示速度は Lighthouse のモバイルで低い点数でした。次は、最初に静止画を見せて3Dを後から始めるなど、速さと表現の両立に取り組みます。</p>
+      <p data-l="en">Inn websites tend to be photos and price tables. Here the goal was to let visitors feel the stay before reading a single price. A 3D tatami room and garden are drawn in the browser, and the camera moves as you scroll. Switching between the four seasons changes the light, trees, room photos and even the menu. Phones draw less, and visitors who reduce motion or whose device can't do 3D can still read everything. But Lighthouse Performance on mobile was low. Next I want to balance speed and expression, for example by showing a still image first and starting the 3D afterwards.</p>
+    </section>
+
+    <section class="sec" aria-labelledby="s1">
+      <div class="sec__head"><span class="sec__num">01</span><h2 class="sec__title" id="s1"><span data-l="ja">ねらい</span><span data-l="en">The aim</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>宿のサイトを、情報を読む場所から、訪れたくなる場所にする。</li>
+          <li>ひとつだけ記憶に残るものを作る：障子がひらき、縁側から庭、露天風呂へ歩いていく体験。</li>
+          <li>地方のお店や宿の方に、写真がなくても世界観を伝える方法があることを見ていただく。</li>
+        </ul>
+        <ul data-l="en">
+          <li>Turn an inn's website from a place to read information into a place you want to visit.</li>
+          <li>Make one memorable thing: the shoji opens, and you walk from the veranda through the garden to the bath.</li>
+          <li>Show local businesses that a mood can be shown even without professional photos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s2">
+      <div class="sec__head"><span class="sec__num">02</span><h2 class="sec__title" id="s2"><span data-l="ja">想定した見る人</span><span data-l="en">Intended audience</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li>このポートフォリオを見る、地方のお店や宿の経営者の方</li>
+          <li>作品の中では、静かな温泉宿を探す大人の旅行者を想定しています</li>
+        </ul>
+        <ul data-l="en">
+          <li>Owners of local shops and inns who look at this portfolio</li>
+          <li>Inside the piece: adult travellers looking for a quiet hot-spring inn</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s3">
+      <div class="sec__head"><span class="sec__num">03</span><h2 class="sec__title" id="s3"><span data-l="ja">設計の流れ</span><span data-l="en">Process</span></h2></div>
+      <div class="sec__body">
+        <ol data-l="ja">
+          <li>コンセプトと色を決める：夜藍、生成、檜の色に、季節ごとのアクセント色</li>
+          <li>スクロールの流れを決める：障子 → 縁側 → 庭 → 露天風呂 → 振り返って部屋</li>
+          <li>3Dの場面を作る</li>
+          <li>見ていただいた感想（「絵のように見える」）を受けて、質感と光をリアルな方向に作り直す</li>
+          <li>スマートフォン、動きを減らす設定、3Dが使えない端末での表示を整える</li>
+        </ol>
+        <ol data-l="en">
+          <li>Concept and colours: night indigo, unbleached cloth, cypress, plus one accent colour per season</li>
+          <li>The scroll path: shoji → veranda → garden → bath → turn back to the room</li>
+          <li>Build the 3D scene</li>
+          <li>After feedback that it looked cartoon-like, rebuild materials and light to look real</li>
+          <li>Handle phones, reduced motion and devices without 3D support</li>
+        </ol>
+        <h3><span data-l="ja">ページの構成</span><span data-l="en">Page structure</span></h3>
+        <div class="wire">
+          <div class="wire__box wire__box--key"><span data-l="ja">3Dの場面（スクロールでカメラが進む）＋ 縦書きのコピー</span><span data-l="en">3D scene (camera moves with scroll) + vertical copy</span></div>
+          <div class="wire__box"><span data-l="ja">季節の切り替え：春・夏・秋・冬</span><span data-l="en">Season switch: spring, summer, autumn, winter</span></div>
+          <div class="wire__box"><span data-l="ja">客室（写真は3Dの場面から撮影し、季節で変わる）</span><span data-l="en">Rooms (photos taken from the 3D scene, they change with the season)</span></div>
+          <div class="wire__box"><span data-l="ja">季節の献立 ／ 宿泊プラン（料金は架空の例）</span><span data-l="en">Seasonal menu / stay plans (example prices)</span></div>
+          <div class="wire__box wire__box--cta"><span data-l="ja">予約フォーム（デモ。送信されません）</span><span data-l="en">Booking form (demo, sends nothing)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s4">
+      <div class="sec__head"><span class="sec__num">04</span><h2 class="sec__title" id="s4"><span data-l="ja">主な判断</span><span data-l="en">Key decisions</span></h2></div>
+      <div class="sec__body">
+        <div class="decisions">
+          <div class="decision">
+            <h3><span data-l="ja">3Dライブラリを使わず WebGL2 で描く</span><span data-l="en">Raw WebGL2, no 3D library</span></h3>
+            <p data-l="ja">畳の目、木目、障子の格子、砂紋、水面などの質感を、画像ファイルではなくプログラムで描いています。読み込むファイルが少なく、見た目を細かく調整できます。</p>
+            <p data-l="en">Tatami weave, wood grain, shoji lattice, raked gravel and water are drawn by code, not image files. Fewer files to download, and full control over the look.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">季節で、すべてが変わる</span><span data-l="en">The season changes everything</span></h3>
+            <p data-l="ja">光、空、木、舞う花びらや雪、床の間の花、客室の写真、献立が季節に合わせて変わります。アクセント色もブランドではなく季節の色にしました。</p>
+            <p data-l="en">Light, sky, trees, falling petals or snow, the flower in the alcove, the room photos and the menu all follow the season. Even the accent colour belongs to the season, not the brand.</p>
+          </div>
+          <div class="decision">
+            <h3><span data-l="ja">誰でも内容を読めるように</span><span data-l="en">Readable for everyone</span></h3>
+            <p data-l="ja">スマートフォンでは草や粒の数を約3分の1にし、影も軽くします。動きを減らす設定では粒の動きを抑え、3Dが使えない端末では背景を絵に替えて、文章はすべて読めます。</p>
+            <p data-l="en">Phones draw about a third of the grass and particles, with lighter shadows. With reduced motion the particles barely move, and without 3D support a painted background replaces the scene; all text stays readable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s5">
+      <div class="sec__head"><span class="sec__num">05</span><h2 class="sec__title" id="s5"><span data-l="ja">使った技術</span><span data-l="en">Technology</span></h2></div>
+      <div class="sec__body">
+        <ul class="tags">
+          <li>HTML / CSS / JavaScript</li>
+          <li data-l="ja">WebGL2（シェーダー）</li><li data-l="en">WebGL2 (shaders)</li>
+          <li data-l="ja">影・環境光の遮蔽・ブルーム</li><li data-l="en">Shadows, ambient occlusion, bloom</li>
+          <li data-l="ja">GPUで動く粒子</li><li data-l="en">GPU particles</li>
+          <li>GSAP / ScrollTrigger / Lenis</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s6">
+      <div class="sec__head"><span class="sec__num">06</span><h2 class="sec__title" id="s6"><span data-l="ja">担当範囲</span><span data-l="en">My role</span></h2></div>
+      <div class="sec__body">
+        <p data-l="ja">企画、デザイン、3D表現、制作をひとりで担当しました。</p>
+        <p data-l="en">Concept, design, 3D and build, on my own.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s7">
+      <div class="sec__head"><span class="sec__num">07</span><h2 class="sec__title" id="s7"><span data-l="ja">結果</span><span data-l="en">Results</span></h2></div>
+      <div class="sec__body">
+        <table class="scores">
+          <caption class="vh"><span data-l="ja">Lighthouse スコア（2026年11月27日 計測）</span><span data-l="en">Lighthouse scores, measured 27 Nov 2026</span></caption>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Performance</th><th scope="col">Accessibility</th><th scope="col">Best Practices</th><th scope="col">SEO</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><span data-l="ja">モバイル</span><span data-l="en">Mobile</span></th><td><b class="s-low">25</b></td><td><b class="s-good">100</b></td><td><b class="s-good">100</b></td><td><b class="s-good">100</b></td></tr>
+            <tr><th scope="row">PC</th><td><b class="s-low">39</b></td><td><b class="s-good">100</b></td><td><b class="s-good">100</b></td><td><b class="s-good">100</b></td></tr>
+          </tbody>
+        </table>
+        <p class="note"><span data-l="ja">公開中のサイトを Lighthouse で計測（2026年11月27日、100点満点）。2回計測し、低いほうの値を載せています（もう1回はモバイル33、PC45）。</span><span data-l="en">Measured with Lighthouse on the live site, 27 November 2026 (out of 100). Measured twice; the lower result is shown (the other run: mobile 33, desktop 45).</span></p>
+        <p data-l="ja">アクセシビリティ、ベストプラクティス、SEO は100点でした。表示速度は低い結果です。3Dの場面を描き始めるまでの処理が重く、特にスマートフォンでは時間がかかっています。表現を優先した作品ですが、お客様のサイトでは、この速さでは使えないと考えています。</p>
+        <p data-l="en">Accessibility, Best Practices and SEO scored 100. Performance is low: preparing the 3D scene is heavy, especially on phones. This piece puts expression first, but for a client's site I would not accept this speed.</p>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="s8">
+      <div class="sec__head"><span class="sec__num">08</span><h2 class="sec__title" id="s8"><span data-l="ja">次に改善したいこと</span><span data-l="en">What I would improve next</span></h2></div>
+      <div class="sec__body">
+        <ul data-l="ja">
+          <li><strong>最初の表示：</strong>まず静止画と文章を表示し、3Dはページが落ち着いてから始める。</li>
+          <li><strong>端末に合わせた品質：</strong>端末の性能を測って、描く量を自動で決める。</li>
+          <li><strong>実機での確認：</strong>古いスマートフォンでの動きを確かめる。</li>
+        </ul>
+        <ul data-l="en">
+          <li><strong>First view:</strong> show a still image and the text first, and start the 3D once the page has settled.</li>
+          <li><strong>Quality per device:</strong> measure the device and choose how much to draw automatically.</li>
+          <li><strong>Real devices:</strong> test on older phones.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="../../works/ryokan/"><span data-l="ja">作品を見る</span><span data-l="en">View the piece</span></a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Case studies">
+      <a href="../line-booking/"><span data-l="ja">前の事例</span><span data-l="en">Previous</span><strong data-l="ja">LINE予約アプリ</strong><strong data-l="en">LINE booking app</strong></a>
+      <a href="../"><span data-l="ja">一覧へ</span><span data-l="en">Back to</span><strong data-l="ja">制作事例</strong><strong data-l="en">All work</strong></a>
+    </nav>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__inner">
+      <a href="../../"><span data-l="ja">ディーラカ トップ</span><span data-l="en">Home</span></a>
+      <a href="../"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="../../profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+      <a href="https://github.com/Kdeelaka" rel="noopener">GitHub</a>
+      <p class="foot__copy">&copy; 2026 Kusal Deelaka</p>
+    </div>
+  </footer>
+  <div class="grain" aria-hidden="true"></div>
+</body>
+</html>
