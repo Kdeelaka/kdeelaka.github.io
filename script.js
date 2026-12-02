@@ -41,23 +41,81 @@
         'A site where visitors can quickly find any of many services, from clearing out homes to car help and pest control. Phone and LINE are one tap away on every page.',
       ),
       facts: [
+        [T('種別', 'Type'), T('実案件', 'Client work')],
         [T('業種', 'Business'), T('便利屋', 'Handyman services')],
-        [T('地域', 'Area'), T('山口県・北九州市', 'Yamaguchi and Kitakyushu')],
         [T('担当', 'My role'), T('構成・デザイン・制作・公開', 'Structure, design, build, launch')],
         [T('規模', 'Size'), T('全10ページ', '10 pages')],
       ],
       caseUrl: 'case/nandemo110/',
-      live: false, // the site is paused for now, so the card links to the case study only
+      live: false, // the site is paused for now
+    },
+    ubestay: {
+      name: T('エポカベース宇部 提案サイト', 'Epoca Base Ube proposal site'),
+      summary: T(
+        '宇部市のホテルへご提案したWordPressのオリジナルテーマです。縦書きを使ったデザイン、3Dの客室ツアー、スタッフが自分で更新できる管理画面。',
+        'A custom WordPress theme proposed to a hotel in Ube: vertical Japanese type, a 3D room tour, and an admin that staff can update themselves.',
+      ),
+      facts: [
+        [T('種別', 'Type'), T('ご提案用デモ', 'Proposal demo')],
+        [T('業種', 'Business'), T('ホテル', 'Hotel')],
+        [T('担当', 'My role'), T('企画・デザイン・テーマ制作', 'Planning, design, theme build')],
+        [T('技術', 'Tech'), 'WordPress · PHP · three.js'],
+      ],
+      caseUrl: 'case/ubestay/',
+      live: true,
+    },
+    karubi: {
+      name: T('カルビ大陸 リニューアル案', 'Karubi Tairiku redesign'),
+      summary: T(
+        'アルバイト先の焼肉店のサイトを、スマホ中心に作り直した提案です。メニュー145品の検索・絞り込み・英語表示、食べ放題コースの比較と料金計算ができます。',
+        'A mobile-first redesign proposal for the yakiniku restaurant where I work: a searchable 145-item menu with English, and a course comparison with a price calculator.',
+      ),
+      facts: [
+        [T('種別', 'Type'), T('リニューアルの提案（非公式）', 'Redesign proposal (unofficial)')],
+        [T('業種', 'Business'), T('焼肉店（2店舗）', 'Yakiniku restaurant (2 stores)')],
+        [T('担当', 'My role'), T('企画・デザイン・制作', 'Planning, design, build')],
+        [T('技術', 'Tech'), 'HTML · CSS · JavaScript'],
+      ],
+      live: false,
+    },
+    line: {
+      name: T('LINE予約アプリ', 'LINE booking app'),
+      summary: T(
+        '小さなお店のための予約システムです。お客様はLINEの中で予約し、お店は管理画面のカレンダーで予約・メニュー・顧客を管理します。画面はデモデータです。',
+        'A booking system for small shops. Customers book inside LINE; the shop manages bookings, menus and customers on a calendar dashboard. Screens show demo data.',
+      ),
+      facts: [
+        [T('種別', 'Type'), T('自主制作（制作中）', 'Own project (in progress)')],
+        [T('対象', 'For'), T('美容室・飲食店など', 'Salons, restaurants and more')],
+        [T('担当', 'My role'), T('企画・設計・制作', 'Planning, design, build')],
+        [T('技術', 'Tech'), 'Next.js · TypeScript · PostgreSQL · LIFF'],
+      ],
+      caseUrl: 'case/line-booking/',
+      live: false,
+    },
+    shiftcho: {
+      name: T('シフト帳（シフト管理アプリ）', 'Shiftcho (shift app)'),
+      summary: T(
+        '自分のアルバイト経験から作った、飲食店のシフト管理アプリです。希望の提出からシフト作成・公開・交代まで。週28時間、休憩、勤務間の休息、人手不足を自動でチェックします。画面はデモデータです。',
+        'A shift app for restaurants, based on my own part-time work: shift wishes, building and publishing the schedule, and swaps. It checks the 28-hour limit, breaks, rest between shifts and understaffing. Screens show demo data.',
+      ),
+      facts: [
+        [T('種別', 'Type'), T('自主制作（制作中）', 'Own project (in progress)')],
+        [T('対象', 'For'), T('飲食店', 'Restaurants')],
+        [T('担当', 'My role'), T('課題の発見・機能とルールの決定・テスト', 'Finding the problems, deciding features and rules, testing')],
+        [T('技術', 'Tech'), 'Next.js · TypeScript · PostgreSQL'],
+      ],
+      live: false,
     },
     ryokan: {
-      name: '湯宿 しじま',
+      name: T('湯宿 しじま', 'Yuyado Shijima'),
       summary: T(
         '架空の温泉宿のために作ったコンセプト作品です。スクロールすると障子がひらき、庭から露天風呂までを3Dで歩けます。春夏秋冬を切り替えると、光や木々、客室の写真、献立まで季節に合わせて変わります。',
         'A concept site for a fictional hot-spring inn. Scrolling slides the paper doors open and walks you through the garden to the outdoor bath in 3D. Switching the season changes the light, the trees, the room photos and the menu.',
       ),
       facts: [
-        [T('業種', 'Business'), T('温泉旅館（架空）', 'Hot-spring inn (fictional)')],
         [T('種別', 'Type'), T('コンセプト作品', 'Concept work')],
+        [T('業種', 'Business'), T('温泉旅館（架空）', 'Hot-spring inn (fictional)')],
         [T('担当', 'My role'), T('デザイン・3D表現・制作', 'Design, 3D, build')],
         [T('技術', 'Tech'), T('WebGL2によるリアルタイム3D', 'Real-time 3D with WebGL2')],
       ],
@@ -67,36 +125,42 @@
   };
 
   // `home` is where a thumbnail rests, as a share of the free space across and down.
+  // One thumbnail per project; each card has a PC / phone switch.
   const THUMBS = [
     {
       site: 'nandemo', slug: 'nandemo-top', kind: 'pc', pc: 2, sp: 3,
-      label: T('なんでも110番 トップページ', 'Nandemo 110 home page'), page: T('トップページ', 'Home page'), path: 'nandemo110.com',
-      home: { wide: [0.03, 0.06], narrow: [0, 0.0] }, tilt: -2,
+      label: T('なんでも110番', 'Nandemo 110'), page: T('トップページ', 'Home page'), path: 'nandemo110.com',
+      home: { wide: [0.02, 0.04], narrow: [0, 0] }, tilt: -2,
     },
     {
-      site: 'nandemo', slug: 'nandemo-top', kind: 'sp', pc: 2, sp: 3,
-      label: T('スマートフォン', 'Smartphone'), page: T('トップページ（スマートフォン）', 'Home page (smartphone)'), path: 'nandemo110.com',
-      home: { wide: [0.97, 0.1], narrow: [0.04, 0.4] }, tilt: 3,
+      site: 'karubi', slug: 'karubi', kind: 'sp', pc: 1, sp: 2,
+      label: T('カルビ大陸 リニューアル案', 'Karubi Tairiku redesign'), page: T('トップページ', 'Home page'), path: T('プレビュー版（非公開）', 'Preview (not public)'),
+      home: { wide: [0.98, 0.04], narrow: [1, 0.2] }, tilt: 3,
     },
     {
-      site: 'nandemo', slug: 'nandemo-gaiju', kind: 'pc', pc: 2, sp: 4,
-      label: T('なんでも110番 害獣駆除', 'Nandemo 110 pest control'), page: T('害獣駆除ページ', 'Pest control page'), path: 'nandemo110.com/gaiju/',
-      home: { wide: [0.5, 0.04], narrow: [1, 0.18] }, tilt: 2,
+      site: 'ubestay', slug: 'ubestay', kind: 'pc', pc: 2, sp: 3,
+      label: T('エポカベース宇部 提案サイト', 'Epoca Base Ube proposal'), page: T('トップページ', 'Home page'), path: 'kdeelaka.github.io/ubestay-demo/',
+      home: { wide: [0.37, 0.02], narrow: [0, 0.3] }, tilt: 2,
     },
     {
-      site: 'nandemo', slug: 'nandemo-kuruma', kind: 'pc', pc: 1, sp: 2,
-      label: T('なんでも110番 車のサービス', 'Nandemo 110 car services'), page: T('車のサービスページ', 'Car services page'), path: 'nandemo110.com/kuruma/',
-      home: { wide: [0.86, 0.96], narrow: [1, 0.52] }, tilt: -3,
+      site: 'line', slug: 'line-booking', kind: 'sp', pc: 3, sp: 3,
+      label: T('LINE予約アプリ', 'LINE booking app'), page: T('予約画面と管理画面', 'Booking and dashboard'), path: T('デモデータ', 'Demo data'),
+      home: { wide: [0.72, 0.08], narrow: [0.02, 0.6] }, tilt: -2.5,
+    },
+    {
+      site: 'shiftcho', slug: 'shiftcho', kind: 'pc', pc: 2, sp: 2,
+      label: T('シフト帳', 'Shiftcho'), page: T('シフト表（店長）', 'Schedule (manager)'), path: T('デモデータ', 'Demo data'),
+      home: { wide: [0.98, 0.98], narrow: [1, 0.58] }, tilt: -3,
     },
     {
       site: 'ryokan', slug: 'ryokan', kind: 'pc', pc: 2, sp: 3,
-      label: T('湯宿 しじま（コンセプト作品）', 'Yuyado Shijima (concept work)'), page: T('トップページ', 'Home page'), path: 'kdeelaka.github.io/works/ryokan/',
-      home: { wide: [0.45, 0.98], narrow: [1, 0.8] }, tilt: -1.5,
+      label: T('湯宿 しじま（コンセプト作品）', 'Yuyado Shijima (concept)'), page: T('トップページ', 'Home page'), path: 'kdeelaka.github.io/works/ryokan/',
+      home: { wide: [0.5, 0.97], narrow: [1, 0.86] }, tilt: -1.5,
     },
     {
       slot: true, kind: 'pc', href: 'case/',
       label: T('制作事例をすべて見る', 'See all case studies'), title: T('課題と判断は、事例ページで。', 'The thinking behind each one.'),
-      home: { wide: [0.04, 0.94], narrow: [0.02, 1] }, tilt: 1.5,
+      home: { wide: [0.02, 0.96], narrow: [0.02, 1] }, tilt: 1.5,
     },
   ];
 
@@ -569,9 +633,11 @@
       });
 
       const links = el('div', 'card__links');
-      const story = el('a', 'btn', T('制作事例を読む', 'Read the case study'));
-      story.href = site.caseUrl;
-      links.append(story);
+      if (site.caseUrl) {
+        const story = el('a', 'btn', T('制作事例を読む', 'Read the case study'));
+        story.href = site.caseUrl;
+        links.append(story);
+      }
       if (site.live) {
         const live = el('a', 'btn btn--ghost', T('サイトを開く', 'Open the site'));
         live.href = `https://${data.path}`;
