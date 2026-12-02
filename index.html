@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" data-lang="ja" data-title-en="Kusal Deelaka | Web designer and front-end developer">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ディーラカ｜ウェブデザイン・ブランディング</title>
-  <meta name="description" content="ウェブデザインとブランディングのディーラカ。あなたの歩みを、選ばれる理由に。2023年からのIT・Web制作の実務経験をもとに、物語が伝わり、ブランドが育つウェブサイトをつくります。まずはお電話・LINE・フォームからご相談ください。">
+  <title>ディーラカ（Kusal Deelaka）｜ウェブデザイナー・フロントエンド開発</title>
+  <meta name="description" content="Kusal Deelaka（ディーラカ）のポートフォリオ。デザインから実装まで担当するウェブデザイナー・フロントエンド開発者です。山口県在住。宇部市周辺またはリモートでのお仕事を探しています。">
   <meta name="theme-color" content="#0C0517">
   <meta name="format-detection" content="telephone=no">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="profile">
   <meta property="og:site_name" content="ディーラカ">
-  <meta property="og:title" content="物語が、ブランドになる。｜ディーラカ">
-  <meta property="og:description" content="ウェブデザインとブランディングのディーラカ。あなたの歩みを、選ばれる理由に。">
+  <meta property="og:title" content="ディーラカ（Kusal Deelaka）｜ウェブデザイナー・フロントエンド開発">
+  <meta property="og:description" content="デザインから、実装まで。制作事例、デザインの仕事、プロフィールをまとめたポートフォリオです。">
   <meta property="og:url" content="https://kdeelaka.github.io/">
   <meta property="og:image" content="https://kdeelaka.github.io/assets/og-image.jpg">
   <link rel="canonical" href="https://kdeelaka.github.io/">
@@ -19,19 +19,23 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
+  <script>(function(){var d=document.documentElement,l=null,q=null;try{q=new URLSearchParams(location.search).get('lang');l=q||localStorage.getItem('dk-lang');if(q)localStorage.setItem('dk-lang',q==='en'?'en':'ja')}catch(e){}l=l==='en'?'en':'ja';d.setAttribute('data-lang',l);d.lang=l;if(l==='en')document.title=d.getAttribute('data-title-en')})();</script>
   <link rel="preload" href="assets/fonts/mincho-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "ディーラカ",
-    "alternateName": "Deelaka",
-    "founder": { "@type": "Person", "name": "Kusal Deelaka" },
-    "description": "ウェブデザインとブランディング",
-    "telephone": "+81-70-6693-1812",
-    "knowsLanguage": "ja"
+    "@type": "Person",
+    "name": "Kusal Deelaka",
+    "alternateName": "ディーラカ",
+    "jobTitle": "Web designer and front-end developer",
+    "url": "https://kdeelaka.github.io/",
+    "email": "mailto:kusaldeelakawork@gmail.com",
+    "sameAs": ["https://github.com/Kdeelaka"],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Sri Lanka Institute of Information Technology (SLIIT)" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Sanyo-Onoda", "addressRegion": "Yamaguchi", "addressCountry": "JP" },
+    "knowsLanguage": ["ja", "en", "si"]
   }
   </script>
 
@@ -41,7 +45,7 @@
   <script defer src="script.js"></script>
 </head>
 <body>
-  <a class="skip" href="#mission">本文へ移動</a>
+  <a class="skip" href="#mission"><span data-l="ja">本文へ移動</span><span data-l="en">Skip to content</span></a>
 
   <div class="loader" id="loader" aria-hidden="true">
     <div class="loader__curtain loader__curtain--top"></div>
@@ -51,21 +55,25 @@
   </div>
 
   <header class="nav" id="nav">
-    <a class="nav__brand" href="#top"><svg class="nav__mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M81.95 38.37 A34 34 0 1 1 61.63 18.05" fill="none" stroke="#B18CFF" stroke-width="10" stroke-linecap="round"/><circle cx="74.04" cy="25.96" r="10" fill="#FFB877"/></svg>ディーラカ</a>
-    <nav class="nav__links" aria-label="ページ内">
-      <a href="#mission">想い</a>
-      <a href="#services">できること</a>
-      <a href="#works">制作実績</a>
+    <a class="nav__brand" href="#top" aria-label="ディーラカ"><svg class="nav__mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M81.95 38.37 A34 34 0 1 1 61.63 18.05" fill="none" stroke="#B18CFF" stroke-width="10" stroke-linecap="round"/><circle cx="74.04" cy="25.96" r="10" fill="#FFB877"/></svg><span class="nav__name">ディーラカ</span></a>
+    <nav class="nav__links" aria-label="Page">
+      <a href="#works"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+      <a href="#design"><span data-l="ja">デザイン</span><span data-l="en">Design</span></a>
+      <a href="#profile"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
     </nav>
-    <a class="btn btn--nav" href="#contact">相談する</a>
+    <div class="lang-switch" role="group" aria-label="Language / 言語">
+      <a href="?lang=ja" lang="ja" data-set-lang="ja">JA</a>
+      <a href="?lang=en" lang="en" data-set-lang="en">EN</a>
+    </div>
+    <a class="btn btn--nav" href="#contact"><span data-l="ja">連絡する</span><span data-l="en">Contact</span></a>
   </header>
 
   <!-- The film. The title sits under the canvas, so he stands in front of it. -->
   <div class="cinema" id="cinema">
     <div class="titlecard" id="titlecard">
       <h1 class="titlecard__title">
-        <span class="titlecard__col titlecard__col--first" id="title-first">物語が、</span>
-        <span class="titlecard__col titlecard__col--second" id="title-second">ブランドになる。</span>
+        <span class="titlecard__col titlecard__col--first" id="title-first"><span data-l="ja">デザインから、</span><span data-l="en">From design</span></span>
+        <span class="titlecard__col titlecard__col--second" id="title-second"><span data-l="ja">実装まで。</span><span data-l="en">to code.</span></span>
       </h1>
     </div>
     <canvas class="film" id="film" aria-hidden="true"></canvas>
@@ -74,51 +82,60 @@
 
   <main id="top">
     <!-- 1. Hero: Scene 1 -->
-    <section class="reel reel--orbit" data-reel="orbit" aria-label="ごあいさつ">
+    <section class="reel reel--orbit" data-reel="orbit" aria-label="Introduction">
       <div class="reel__stage">
-        <p class="act">第一幕　光の軌道</p>
+        <p class="act"><span data-l="ja">第一幕　光の軌道</span><span data-l="en">Act I　Orbit</span></p>
         <div class="intro" id="intro" data-in="-1" data-out=".17">
-          <p class="intro__lead">あなたの歩みを、選ばれる理由に。<br>ウェブデザインとブランディングのディーラカです。</p>
+          <p class="intro__lead" data-l="ja">ウェブデザイナー・フロントエンド開発の<br>ディーラカ（Kusal Deelaka）です。</p>
+          <p class="intro__lead" data-l="en">I'm Kusal Deelaka, a web designer and front-end developer.</p>
           <div class="actions">
-            <a class="btn" href="#contact">まずは相談する</a>
-            <a class="tel" data-tel href="#"></a>
+            <a class="btn" href="#works"><span data-l="ja">制作事例を見る</span><span data-l="en">See my work</span></a>
+            <a class="textlink" href="profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
           </div>
         </div>
-        <p class="caption" data-in=".2" data-out=".44"><span class="ph">どの仕事にも、</span><br><span class="ph">まだ語られていない</span><span class="ph">物語があります。</span></p>
-        <p class="caption" data-in=".46" data-out=".69"><span class="ph">その物語を、</span><span class="ph">形と色と言葉にするのが</span><br><span class="ph">私の仕事です。</span></p>
-        <p class="caption" data-in=".71" data-out=".95"><span class="ph">見た人の記憶に残り、</span><br><span class="ph">選ばれるウェブサイトへ。</span></p>
+        <p class="caption" data-in=".2" data-out=".44" data-l="ja"><span class="ph">見た目のデザインだけでなく、</span><br><span class="ph">使う人が迷わない</span><span class="ph">仕組みまで。</span></p>
+        <p class="caption" data-in=".2" data-out=".44" data-l="en"><span class="ph">Not only how it looks,</span><br><span class="ph">but how it works</span> <span class="ph">for the people using it.</span></p>
+        <p class="caption" data-in=".46" data-out=".69" data-l="ja"><span class="ph">Figmaでの画面設計から、</span><br><span class="ph">コード、データベース、</span><span class="ph">テストまで。</span></p>
+        <p class="caption" data-in=".46" data-out=".69" data-l="en"><span class="ph">From screens in Figma</span><br><span class="ph">to code, databases</span> <span class="ph">and tests.</span></p>
+        <p class="caption" data-in=".71" data-out=".95" data-l="ja"><span class="ph">日本のチームの一員として、</span><br><span class="ph">長く働きたいと</span><span class="ph">考えています。</span></p>
+        <p class="caption" data-in=".71" data-out=".95" data-l="en"><span class="ph">I want to grow</span><br><span class="ph">with a team</span> <span class="ph">in Japan.</span></p>
       </div>
     </section>
 
     <div class="sheet sheet--first">
       <!-- 2. Animated stats strip -->
-      <section class="stats" aria-label="数字で見るディーラカ">
+      <section class="stats" aria-label="Numbers">
         <dl class="stats__row">
           <div class="stat">
-            <dt class="stat__value"><span class="stat__year">2023</span><span class="stat__unit">年〜</span></dt>
-            <dd class="stat__label">IT・Web制作の<br>実務経験</dd>
+            <dt class="stat__value"><span class="stat__year">2023</span><span class="stat__unit"><span data-l="ja">年〜</span><span data-l="en">–</span></span></dt>
+            <dd class="stat__label" data-l="ja">IT・Web制作の<br>実務経験</dd>
+            <dd class="stat__label" data-l="en">IT and web work<br>since 2023</dd>
           </div>
           <div class="stat">
             <dt class="stat__value"><span data-count="100">100</span></dt>
-            <dd class="stat__label">なんでも110番の<br>SEOスコア</dd>
+            <dd class="stat__label" data-l="ja">なんでも110番の<br>SEOスコア</dd>
+            <dd class="stat__label" data-l="en">SEO score,<br>Nandemo 110</dd>
           </div>
           <div class="stat">
             <dt class="stat__value"><span data-count="100">100</span></dt>
-            <dd class="stat__label">なんでも110番の<br>アクセシビリティ</dd>
+            <dd class="stat__label" data-l="ja">なんでも110番の<br>アクセシビリティ</dd>
+            <dd class="stat__label" data-l="en">Accessibility,<br>Nandemo 110</dd>
           </div>
           <div class="stat">
-            <dt class="stat__value"><span data-count="1">1</span><span class="stat__unit">窓口</span></dt>
-            <dd class="stat__label">ご相談から公開まで<br>同じ担当者が対応</dd>
+            <dt class="stat__value"><span data-count="4">4</span><span class="stat__unit"><span data-l="ja">名</span><span data-l="en">people</span></span></dt>
+            <dd class="stat__label" data-l="ja">前職で率いた<br>チームの人数</dd>
+            <dd class="stat__label" data-l="en">The team I led<br>in my last job</dd>
           </div>
         </dl>
-        <p class="stats__note">スコアは Lighthouse による計測（2026年11月、100点満点）。アクセシビリティはパソコン表示の値です。</p>
+        <p class="stats__note" data-l="ja">スコアは Lighthouse による計測（2026年11月、100点満点）。アクセシビリティはパソコン表示の値です。</p>
+        <p class="stats__note" data-l="en">Scores measured with Lighthouse (November 2026, out of 100). Accessibility is the desktop score.</p>
       </section>
 
       <!-- 3. Mission -->
       <section class="mission" id="mission" aria-labelledby="mission-title">
         <div class="mission__stage">
-          <h2 class="mission__text" id="mission-title"><span class="ph">ひとりでも</span><span class="ph">多くの人を、</span><br><span class="ph">その人らしい</span><span class="ph">プロの姿で、</span><br><span class="ph">ウェブの世界へ。</span></h2>
-          <p class="mission__note" id="mission-note">いい仕事をしているのに、ウェブではその魅力が伝わっていない。そんなお店や会社を、ひとつでも減らしたい。それが、私がこの仕事を続ける理由です。</p>
+          <h2 class="mission__text" id="mission-title"><span data-l="ja"><span class="ph">デザインと</span><span class="ph">技術の</span><br><span class="ph">あいだを、</span><br><span class="ph">つなぐ人に。</span></span><span data-l="en"><span class="ph">Bridging</span><br><span class="ph">design</span><br><span class="ph">and code.</span></span></h2>
+          <p class="mission__note" id="mission-note"><span data-l="ja">見た目のデザインと、それを動かす仕組み。両方がわかる人がいると、チームの仕事は速く、正確になります。私は、その役目を担える人になりたいと考えています。</span><span data-l="en">When one person understands both the design and the code behind it, a team moves faster and makes fewer mistakes. That is the role I want to play.</span></p>
         </div>
       </section>
 
@@ -127,27 +144,33 @@
         <div class="pillars__stage">
           <div class="pillars__track" id="pillars-track">
             <div class="pillars__intro">
-              <h2 class="vertical-title" id="pillars-title" data-rise><span class="ph">大切にしている、</span><br><span class="ph">みっつのこと。</span></h2>
+              <h2 class="vertical-title" id="pillars-title" data-rise><span data-l="ja"><span class="ph">仕事で、</span><br><span class="ph">大切にしていること。</span></span><span data-l="en"><span class="ph">Three things</span><br><span class="ph">I care about.</span></span></h2>
             </div>
             <article class="pillar">
-              <p class="pillar__kanji" aria-hidden="true"><span class="pillar__line">語</span><span class="pillar__window"><span class="pillar__fill">語</span></span></p>
+              <p class="pillar__kanji" aria-hidden="true"><span class="pillar__line">聴</span><span class="pillar__window"><span class="pillar__fill">聴</span></span></p>
               <div class="pillar__body">
-                <h3 class="pillar__title"><span class="ph">歩みを、</span><span class="ph">語る。</span></h3>
-                <p>まずはお話を聞かせてください。何を大切にしてきたのか、誰に届けたいのか。お客様の言葉から、伝えるべき物語を見つけます。</p>
+                <h3 class="pillar__title" data-l="ja"><span class="ph">現場の声を、</span><span class="ph">聴く。</span></h3>
+                <h3 class="pillar__title" data-l="en"><span class="ph">Listen</span> <span class="ph">to the people who use it.</span></h3>
+                <p data-l="ja">シフト管理アプリは、自分が働く飲食店で見た「希望の集計に時間がかかる」「週28時間を超えそうになる」という問題から作りました。使う人の立場で考えます。</p>
+                <p data-l="en">My shift app started from problems I saw at the restaurant where I work: collecting shift wishes takes hours, and staff come close to the 28-hour limit. I start from the people who use the product.</p>
               </div>
             </article>
             <article class="pillar">
               <p class="pillar__kanji" aria-hidden="true"><span class="pillar__line">形</span><span class="pillar__window"><span class="pillar__fill">形</span></span></p>
               <div class="pillar__body">
-                <h3 class="pillar__title"><span class="ph">想いを、</span><span class="ph">形に。</span></h3>
-                <p>色、書体、写真、余白。ブランドの世界観をひとつに整え、ひと目で信頼されるデザインに仕上げます。</p>
+                <h3 class="pillar__title" data-l="ja"><span class="ph">設計を、</span><span class="ph">形に。</span></h3>
+                <h3 class="pillar__title" data-l="en"><span class="ph">Turn plans</span> <span class="ph">into working pages.</span></h3>
+                <p data-l="ja">Figmaでの画面設計から、HTML・CSS・JavaScript、WordPress、Next.jsでの実装、公開まで、ひとりで通して担当できます。</p>
+                <p data-l="en">I can take a project from screen design in Figma to code in HTML, CSS and JavaScript, WordPress or Next.js, and on to launch.</p>
               </div>
             </article>
             <article class="pillar">
-              <p class="pillar__kanji" aria-hidden="true"><span class="pillar__line">育</span><span class="pillar__window"><span class="pillar__fill">育</span></span></p>
+              <p class="pillar__kanji" aria-hidden="true"><span class="pillar__line">確</span><span class="pillar__window"><span class="pillar__fill">確</span></span></p>
               <div class="pillar__body">
-                <h3 class="pillar__title"><span class="ph">ブランドを、</span><span class="ph">育てる。</span></h3>
-                <p>見つかる。伝わる。すぐ連絡できる。公開したその日から、お客様の商売を後押しするサイトをつくります。</p>
+                <h3 class="pillar__title" data-l="ja"><span class="ph">品質を、</span><span class="ph">確かめる。</span></h3>
+                <h3 class="pillar__title" data-l="en"><span class="ph">Check</span> <span class="ph">the quality.</span></h3>
+                <p data-l="ja">自動テスト、アクセシビリティ、表示速度。作って終わりにせず、数字で確かめてから直します。</p>
+                <p data-l="en">Automated tests, accessibility and page speed. I don't stop at "it works": I measure, then fix what the numbers show.</p>
               </div>
             </article>
           </div>
@@ -158,81 +181,98 @@
       <section class="story" id="story" aria-labelledby="story-title">
         <div class="sheet__inner">
           <div class="story__grid">
-            <h2 class="vertical-title" id="story-title" data-rise><span class="ph">ディーラカと、</span><br><span class="ph">呼んでください。</span></h2>
+            <h2 class="vertical-title" id="story-title" data-rise><span data-l="ja"><span class="ph">ディーラカと、</span><br><span class="ph">呼んでください。</span></span><span data-l="en"><span class="ph">Please call me</span><br><span class="ph">Deelaka.</span></span></h2>
             <div class="story__body">
-              <p>本名は Kusal Deelaka。覚えやすいように、ディーラカと名乗っています。</p>
-              <p>2023年にスリランカのIT企業でウェブサイトの仕事を始めました。サイトや販促物をつくり、お客様と話を重ねるなかで、確信してきたことがあります。</p>
+              <p data-l="ja">本名は Kusal Deelaka。覚えやすいように、ディーラカと名乗っています。</p>
+              <p data-l="en">My full name is Kusal Deelaka. Deelaka is easier to remember.</p>
+              <p data-l="ja">スリランカの大学（SLIIT）で情報技術を学び、2023年からIT企業でウェブサイト制作とデジタルマーケティングを担当しました。IT Executiveとしては4名のチームをまとめ、ウェブサイト、ホテルのバーチャルツアー、販促物の制作を進めました。</p>
+              <p data-l="en">I studied IT at SLIIT in Sri Lanka and started working at an IT company in 2023, on websites and digital marketing. As IT Executive I led a team of four, building websites, virtual tours for hotels, and marketing material.</p>
+              <p data-l="ja">2025年11月に来日し、いまは山口県に住んでいます。飲食店で働きながら、日本のお店や会社のためのウェブサイトとアプリをつくっています。</p>
+              <p data-l="en">I moved to Japan in November 2025 and live in Yamaguchi. I work part-time in a restaurant while building websites and apps for local shops and companies.</p>
             </div>
           </div>
-          <p class="story__pull" data-rise><span class="ph">人の心を動かすのは、</span><br><span class="ph">機能の数ではありません。</span><br><span class="ph">その仕事に込められた</span><span class="ph">物語です。</span></p>
-          <p class="story__end">いまは日本で、お客様の物語をウェブのかたちにしています。</p>
+          <p class="story__pull" data-rise><span data-l="ja"><span class="ph">人の心を動かすのは、</span><br><span class="ph">機能の数ではありません。</span><br><span class="ph">その仕事に込められた</span><span class="ph">物語です。</span></span><span data-l="en"><span class="ph">What moves people</span><br><span class="ph">is not the number of features.</span><br><span class="ph">It is the story</span> <span class="ph">behind the work.</span></span></p>
+          <p class="story__end"><span data-l="ja">宇部市周辺、またはリモートで、一緒に働けるチームを探しています。</span><span data-l="en">I am looking for a team in the Ube area, or a remote one.</span></p>
         </div>
         <div class="marquee" id="marquee" aria-hidden="true">
           <div class="marquee__row" id="marquee-row">
-            <span>ウェブデザイン</span><i></i><span>ブランディング</span><i></i>
-            <span>ウェブデザイン</span><i></i><span>ブランディング</span><i></i>
+            <span data-l="ja">ウェブデザイン</span><span data-l="en">Web design</span><i></i><span data-l="ja">フロントエンド開発</span><span data-l="en">Front-end development</span><i></i>
+            <span data-l="ja">ウェブデザイン</span><span data-l="en">Web design</span><i></i><span data-l="ja">フロントエンド開発</span><span data-l="en">Front-end development</span><i></i>
           </div>
         </div>
       </section>
     </div>
 
-    <!-- 6. Service: Scene 2 -->
+    <!-- 6. Skills: Scene 2 -->
     <section class="reel reel--builder" data-reel="builder" id="services" aria-labelledby="services-title">
       <div class="reel__stage">
-        <p class="act">第二幕　つくる人</p>
-        <h2 class="reel-title" id="services-title" data-in=".02" data-out=".3"><span class="ph">できることは、</span><span class="ph">ふたつ。</span></h2>
+        <p class="act"><span data-l="ja">第二幕　つくる人</span><span data-l="en">Act II　The maker</span></p>
+        <h2 class="reel-title" id="services-title" data-in=".02" data-out=".3"><span data-l="ja"><span class="ph">できることは、</span><span class="ph">ふたつ。</span></span><span data-l="en"><span class="ph">Two things</span> <span class="ph">I do.</span></span></h2>
 
         <article class="offer offer--left" data-in=".32" data-out=".63">
-          <h3 class="offer__name">ウェブデザイン</h3>
-          <p class="offer__lead">初めて見た人が、迷わず信頼できるサイトへ。</p>
-          <ul class="offer__list">
-            <li>構成の設計</li>
-            <li>デザイン</li>
-            <li>サイト制作</li>
-            <li>スマートフォン対応</li>
-            <li>検索対策の基本</li>
-            <li>電話・LINE・フォームへの導線</li>
+          <h3 class="offer__name"><span data-l="ja">デザイン</span><span data-l="en">Design</span></h3>
+          <p class="offer__lead"><span data-l="ja">迷わず使える画面と、伝わるビジュアルを。</span><span data-l="en">Screens that are easy to use, visuals that get the message across.</span></p>
+          <ul class="offer__list" data-l="ja">
+            <li>UI/UXデザイン（Figma）</li>
+            <li>ウェブサイトのデザイン</li>
+            <li>ポスター・チラシ・バナー・SNS</li>
+            <li>商品紹介動画</li>
+            <li>360度バーチャルツアー</li>
+          </ul>
+          <ul class="offer__list" data-l="en">
+            <li>UI/UX design (Figma)</li>
+            <li>Website design</li>
+            <li>Posters, flyers, banners, social posts</li>
+            <li>Product videos</li>
+            <li>360° virtual tours</li>
           </ul>
         </article>
 
         <article class="offer offer--right" data-in=".65" data-out=".97">
-          <h3 class="offer__name">ブランディング</h3>
-          <p class="offer__lead">名前、色、言葉を、ひとつの世界観に。</p>
-          <ul class="offer__list">
-            <li>ロゴ</li>
-            <li>ブランドカラー</li>
-            <li>書体の選定</li>
-            <li>キャッチコピー</li>
-            <li>SNS・名刺への展開</li>
+          <h3 class="offer__name"><span data-l="ja">開発</span><span data-l="en">Development</span></h3>
+          <p class="offer__lead"><span data-l="ja">デザインを、動くウェブサイトとアプリに。</span><span data-l="en">Turning designs into working websites and apps.</span></p>
+          <ul class="offer__list" data-l="ja">
+            <li>HTML・CSS・JavaScript</li>
+            <li>WordPress オリジナルテーマ</li>
+            <li>React・Next.js・TypeScript</li>
+            <li>PostgreSQL・REST API</li>
+            <li>自動テスト・アクセシビリティ・SEO</li>
+          </ul>
+          <ul class="offer__list" data-l="en">
+            <li>HTML, CSS, JavaScript</li>
+            <li>Custom WordPress themes</li>
+            <li>React, Next.js, TypeScript</li>
+            <li>PostgreSQL, REST APIs</li>
+            <li>Automated tests, accessibility, SEO</li>
           </ul>
         </article>
       </div>
     </section>
 
-    <!-- 7. Featured work -->
+    <!-- 7. Work -->
     <section class="sheet sheet--works" id="works" aria-labelledby="works-title">
       <div class="sheet__inner sheet__inner--wide">
         <div class="works-head">
-          <h2 class="heading" id="works-title" data-rise><span class="ph">つくったものを、</span><span class="ph">手にとってください。</span></h2>
-          <p class="works-head__hint">サムネイルは自由に動かせます。開くと、その場でサイトの中を見られます。</p>
+          <h2 class="heading" id="works-title" data-rise><span data-l="ja"><span class="ph">つくったものを、</span><span class="ph">手にとってください。</span></span><span data-l="en"><span class="ph">Pick up</span> <span class="ph">what I've made.</span></span></h2>
+          <p class="works-head__hint"><span data-l="ja">サムネイルは自由に動かせます。開くと、その場でサイトの中を見られます。</span><span data-l="en">Drag the thumbnails around. Open one to look inside the site right here.</span></p>
         </div>
 
         <div class="browser" id="browser">
           <div class="browser__tabs">
             <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
             <div class="tabs" id="tabs">
-              <button class="tab is-active" type="button" id="tab-home">制作実績</button>
+              <button class="tab is-active" type="button" id="tab-home"><span data-l="ja">制作実績</span><span data-l="en">Work</span></button>
             </div>
           </div>
           <div class="browser__toolbar">
-            <button class="tool" type="button" id="back" aria-label="制作実績に戻る" disabled>
+            <button class="tool" type="button" id="back" aria-label="Back" disabled>
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
             <div class="address">
               <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-              <span id="address">ディーラカの制作実績</span>
+              <span id="address"></span>
             </div>
-            <button class="tool tool--text" type="button" id="tidy">整列する</button>
+            <button class="tool tool--text" type="button" id="tidy"><span data-l="ja">整列する</span><span data-l="en">Tidy up</span></button>
           </div>
 
           <div class="stage" id="stage">
@@ -244,109 +284,164 @@
           </div>
 
           <div class="browser__status">
-            <span id="status">ドラッグで移動、クリックで開く</span>
+            <span id="status"></span>
             <span class="browser__coords" id="coords" aria-hidden="true"></span>
           </div>
         </div>
 
-        <div class="flow">
-          <h3 class="subheading">ご依頼の流れ</h3>
-          <ol class="steps">
-            <li class="steps__item">
-              <h4>ご相談</h4>
-              <p>お電話・LINE・フォームで、今の状況を聞かせてください。</p>
-            </li>
-            <li class="steps__item">
-              <h4>ヒアリング</h4>
-              <p>お客様の歩みや強みを伺い、内容に合わせてお見積りします。</p>
-            </li>
-            <li class="steps__item">
-              <h4>デザイン・制作</h4>
-              <p>途中で確認していただきながら、形にしていきます。</p>
-            </li>
-            <li class="steps__item">
-              <h4>公開</h4>
-              <p>お客様の物語を、世の中に届けます。</p>
-            </li>
+        <div class="projects-wrap">
+          <h3 class="subheading"><span data-l="ja">制作事例</span><span data-l="en">Case studies</span></h3>
+          <p class="projects-wrap__lead"><span data-l="ja">それぞれの課題、考えたこと、自分の担当、結果をまとめています。</span><span data-l="en">For each one: the problem, how I approached it, what I did myself, and the results.</span></p>
+          <div class="projects">
+            <a class="project" href="case/nandemo110/">
+              <span class="project__img"><img src="assets/case/nandemo-pc.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind"><span data-l="ja">実案件・ウェブサイト</span><span data-l="en">Client website</span></span>
+              <span class="project__name">なんでも110番</span>
+              <span class="project__text"><span data-l="ja">サービスの多い便利屋さんのサイト。3つの入口で探しやすくし、どのページからも電話・LINEで相談できるようにしました。</span><span data-l="en">A handyman business with many services. Three entry points make services easy to find, with phone and LINE on every page.</span></span>
+              <span class="project__meta">HTML · CSS · JavaScript · SEO</span>
+            </a>
+            <a class="project" href="case/ubestay/">
+              <span class="project__img"><img src="assets/case/ubestay-3d-overview.webp" width="1100" height="618" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind"><span data-l="ja">ご提案用デモ・WordPress</span><span data-l="en">Proposal demo · WordPress</span></span>
+              <span class="project__name"><span data-l="ja">エポカベース宇部 提案サイト</span><span data-l="en">Epoca Base Ube proposal site</span></span>
+              <span class="project__text"><span data-l="ja">宇部市のホテルへご提案したWordPressオリジナルテーマ。スタッフが自分で更新でき、客室は3Dで見られます。</span><span data-l="en">A custom WordPress theme proposed to a hotel in Ube. Staff update it themselves, and rooms can be viewed in 3D.</span></span>
+              <span class="project__meta">WordPress · PHP · three.js</span>
+            </a>
+            <a class="project" href="case/line-booking/">
+              <span class="project__img"><img src="assets/case/line-dashboard-day.webp" width="1100" height="739" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind"><span data-l="ja">制作中・ウェブアプリ</span><span data-l="en">In progress · Web app</span></span>
+              <span class="project__name"><span data-l="ja">LINE予約アプリ</span><span data-l="en">LINE booking app</span></span>
+              <span class="project__text"><span data-l="ja">小さなお店のための、LINEの中で完結する予約システム。ダブルブッキングをデータベースでも防ぎます。</span><span data-l="en">A booking system for small shops that works inside LINE. The database itself prevents double bookings.</span></span>
+              <span class="project__meta">Next.js · TypeScript · PostgreSQL · LIFF</span>
+            </a>
+            <a class="project" href="case/shijima/">
+              <span class="project__img"><img src="assets/works/ryokan/pc-thumb.webp" width="720" height="450" alt="" loading="lazy" decoding="async"></span>
+              <span class="project__kind"><span data-l="ja">コンセプト作品・3D</span><span data-l="en">Concept work · 3D</span></span>
+              <span class="project__name">湯宿 しじま</span>
+              <span class="project__text"><span data-l="ja">架空の温泉宿のコンセプトサイト。スクロールで庭から露天風呂まで3Dで歩け、季節で光や献立が変わります。</span><span data-l="en">A concept site for a fictional hot-spring inn. Scroll to walk to the bath in 3D; the season changes the light and the menu.</span></span>
+              <span class="project__meta">WebGL2 · GSAP</span>
+            </a>
+          </div>
+          <p class="projects-wrap__more"><span data-l="ja">飲食店のシフト管理アプリも制作中です。</span><span data-l="en">A restaurant shift app is also in progress.</span> <a class="textlink" href="case/"><span data-l="ja">制作事例の一覧へ</span><span data-l="en">All work</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Design work -->
+    <section class="sheet sheet--design" id="design" aria-labelledby="design-title">
+      <div class="sheet__inner sheet__inner--wide">
+        <div class="works-head">
+          <h2 class="heading" id="design-title" data-rise><span data-l="ja"><span class="ph">デザインの</span><span class="ph">仕事。</span></span><span data-l="en"><span class="ph">Design</span> <span class="ph">work.</span></span></h2>
+          <p class="works-head__hint"><span data-l="ja">会社での仕事と並行して、RedThreadという名前で個人で活動していたときの制作物です（スリランカの企業向け）。</span><span data-l="en">Work I made for businesses in Sri Lanka under the name RedThread, alongside my company job.</span></p>
+        </div>
+        <div class="designs">
+          <figure class="design design--wide">
+            <a href="https://youtu.be/oVphoVs0hlk" target="_blank" rel="noopener"><img src="assets/design/redthread-video.webp" width="1126" height="508" alt="商品紹介動画の画面" loading="lazy" decoding="async"></a>
+            <figcaption><b><span data-l="ja">商品紹介動画</span><span data-l="en">Product video</span></b><span data-l="ja">テンプレートを使わずに構成。ロゴのグラデーションはFigmaで制作。<a href="https://youtu.be/oVphoVs0hlk" target="_blank" rel="noopener">YouTubeで見る</a></span><span data-l="en">Built from scratch, without a template; logo gradients made in Figma. <a href="https://youtu.be/oVphoVs0hlk" target="_blank" rel="noopener">Watch on YouTube</a></span></figcaption>
+          </figure>
+          <figure class="design design--tall">
+            <img src="assets/design/redthread-flyer-aegis.webp" width="700" height="1400" alt="オーディションの告知チラシ" loading="lazy" decoding="async">
+            <figcaption><b><span data-l="ja">告知チラシ</span><span data-l="en">Event flyer</span></b><span data-l="ja">オーディションの告知。</span><span data-l="en">For a talent audition.</span></figcaption>
+          </figure>
+          <figure class="design">
+            <img src="assets/design/redthread-flyers-courses.webp" width="1200" height="1202" alt="講座の案内チラシ3点" loading="lazy" decoding="async">
+            <figcaption><b><span data-l="ja">講座のチラシ</span><span data-l="en">Course flyers</span></b><span data-l="ja">シンハラ語と英語の講座案内。</span><span data-l="en">Course ads in Sinhala and English.</span></figcaption>
+          </figure>
+          <figure class="design">
+            <img src="assets/design/redthread-social-1.webp" width="1200" height="1199" alt="SNS投稿のデザイン9点" loading="lazy" decoding="async">
+            <figcaption><b><span data-l="ja">SNS投稿</span><span data-l="en">Social posts</span></b><span data-l="ja">求人、季節のごあいさつ、商品の紹介。</span><span data-l="en">Job ads, seasonal greetings, product posts.</span></figcaption>
+          </figure>
+          <figure class="design">
+            <img src="assets/design/redthread-social-2.webp" width="1200" height="1195" alt="SNS投稿と広告のデザイン8点" loading="lazy" decoding="async">
+            <figcaption><b><span data-l="ja">SNS投稿・広告</span><span data-l="en">Social posts and ads</span></b><span data-l="ja">飲食、留学、スキンケアなど。</span><span data-l="en">Food, study abroad, skincare and more.</span></figcaption>
+          </figure>
+          <figure class="design">
+            <img src="assets/design/redthread-uiux-board.webp" width="968" height="1065" alt="Figmaの画面設計ボード" loading="lazy" decoding="async">
+            <figcaption><b>UI/UX（Figma）</b><span data-l="ja">求人サービスの画面設計。</span><span data-l="en">Screen design for a job service.</span></figcaption>
+          </figure>
+          <figure class="design">
+            <img src="assets/design/redthread-uiux-flows.webp" width="988" height="1366" alt="Figmaの画面遷移とワイヤーフレーム" loading="lazy" decoding="async">
+            <figcaption><b><span data-l="ja">画面遷移とワイヤーフレーム</span><span data-l="en">Flows and wireframes</span></b><span data-l="ja">アプリの画面のつながりを設計。</span><span data-l="en">How the app's screens connect.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Profile summary -->
+    <section class="sheet sheet--profile" id="profile" aria-labelledby="profile-title">
+      <div class="sheet__inner sheet__inner--wide">
+        <div class="works-head">
+          <h2 class="heading" id="profile-title" data-rise><span data-l="ja"><span class="ph">プロフィール</span></span><span data-l="en"><span class="ph">Profile</span></span></h2>
+        </div>
+        <div class="profile">
+          <dl class="profile__facts">
+            <div><dt><span data-l="ja">働き方</span><span data-l="en">Availability</span></dt><dd><span data-l="ja">いまは週28時間まで。フルタイムは就労ビザのサポートをいただける場合に可能です。いつからでも始められます。</span><span data-l="en">Part-time up to 28 hours a week now. Full-time with work-visa sponsorship. Can start any time.</span></dd></div>
+            <div><dt><span data-l="ja">希望の勤務地</span><span data-l="en">Where</span></dt><dd><span data-l="ja">宇部市周辺、またはリモート（山口県山陽小野田市在住）</span><span data-l="en">Ube area, or remote (I live in Sanyo-Onoda, Yamaguchi)</span></dd></div>
+            <div><dt><span data-l="ja">言語</span><span data-l="en">Languages</span></dt><dd><span data-l="ja">日本語：日常会話レベル（学習中）／英語：ビジネスレベル／シンハラ語：母語</span><span data-l="en">Japanese: everyday conversation (studying) · English: professional · Sinhala: native</span></dd></div>
+            <div><dt><span data-l="ja">学位</span><span data-l="en">Degree</span></dt><dd><span data-l="ja">情報技術 学士（SLIIT、情報システム工学専攻、2025年10月卒業）</span><span data-l="en">BSc (Hons) in IT, Information Systems Engineering, SLIIT (Oct 2025)</span></dd></div>
+          </dl>
+          <ol class="profile__timeline">
+            <li><span class="profile__when"><span data-l="ja">2025年11月〜</span><span data-l="en">Nov 2025 –</span></span><span class="profile__what"><b><span data-l="ja">日本（山口県）</span><span data-l="en">Japan (Yamaguchi)</span></b><span data-l="ja">飲食店でアルバイトをしながら、ウェブサイトとアプリを制作</span><span data-l="en">Part-time restaurant work while building websites and apps</span></span></li>
+            <li><span class="profile__when">2023.8 – 2025.5</span><span class="profile__what"><b>ICT (Pvt) Ltd</b><span data-l="ja">IT Executive（4名のチームリーダー）。ウェブサイト制作、販促物、ホテル・リゾートの360度バーチャルツアー</span><span data-l="en">IT Executive, team lead of 4. Websites, marketing material, 360° virtual tours for hotels and resorts</span></span></li>
+            <li><span class="profile__when">2023.11 – 2025.3</span><span class="profile__what"><b>The Corporate Campus</b><span data-l="ja">Digital Marketing Executive（パートタイム・リモート）。デジタルマーケティングを一人で担当</span><span data-l="en">Digital Marketing Executive (part-time, remote). Ran all digital marketing on my own</span></span></li>
           </ol>
+          <div class="profile__actions">
+            <a class="btn" href="profile/"><span data-l="ja">詳しいプロフィール</span><span data-l="en">Full profile</span></a>
+            <a class="btn btn--ghost" href="assets/resume/kusal-deelaka-shokumukeirekisho.pdf" download><span data-l="ja">職務経歴書（PDF）</span><span data-l="en">Japanese CV (PDF)</span></a>
+            <a class="btn btn--ghost" href="assets/resume/kusal-deelaka-resume-en.pdf" download><span data-l="ja">英文レジュメ（PDF）</span><span data-l="en">Résumé in English (PDF)</span></a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 8. Scene 3 -->
-    <section class="reel reel--gallery" data-reel="gallery" aria-label="ごあいさつの続き">
+    <!-- 10. Scene 3 -->
+    <section class="reel reel--gallery" data-reel="gallery" aria-label="Closing">
       <div class="reel__stage">
-        <p class="act">第三幕　ようこそ</p>
-        <p class="caption" data-in=".14" data-out=".46"><span class="ph">ここまで見てくださり、</span><br><span class="ph">ありがとうございます。</span></p>
+        <p class="act"><span data-l="ja">第三幕　ようこそ</span><span data-l="en">Act III　Welcome</span></p>
+        <p class="caption" data-in=".14" data-out=".46" data-l="ja"><span class="ph">ここまで見てくださり、</span><br><span class="ph">ありがとうございます。</span></p>
+        <p class="caption" data-in=".14" data-out=".46" data-l="en"><span class="ph">Thank you</span><br><span class="ph">for watching.</span></p>
         <div class="closing" data-in=".6" data-out="2">
-          <p class="closing__line"><span class="ph">次の物語は、</span><span class="ph">あなたのものです。</span></p>
-          <a class="btn" href="#contact">まずは相談する</a>
+          <p class="closing__line"><span data-l="ja"><span class="ph">次の物語は、</span><span class="ph">あなたのチームで。</span></span><span data-l="en"><span class="ph">The next chapter,</span> <span class="ph">with your team.</span></span></p>
+          <a class="btn" href="#contact"><span data-l="ja">連絡する</span><span data-l="en">Get in touch</span></a>
         </div>
       </div>
     </section>
 
-    <!-- 9. Final CTA and 10. Footer -->
+    <!-- 11. Contact and footer -->
     <section class="sheet sheet--contact" id="contact" aria-labelledby="contact-title">
       <div class="sheet__inner">
         <div class="contact">
-          <h2 class="vertical-title" id="contact-title" data-rise><span class="ph">あなたの物語を、</span><br><span class="ph">聞かせてください。</span></h2>
+          <h2 class="vertical-title" id="contact-title" data-rise><span data-l="ja"><span class="ph">一緒に働ける日を、</span><br><span class="ph">楽しみにしています。</span></span><span data-l="en"><span class="ph">I look forward</span><br><span class="ph">to working with you.</span></span></h2>
           <div class="contact__ways">
-            <p>まだ何も決まっていなくても大丈夫です。お電話・LINE・フォームで、気軽にご連絡ください。</p>
-            <a class="tel tel--large" data-tel href="#"></a>
-            <a class="btn btn--line" id="line-link" href="#" target="_blank" rel="noopener" hidden>LINEで相談する</a>
+            <p data-l="ja">面接や職場見学のご相談は、メールでお送りください。件名に「採用について」とご記入いただけると助かります。</p>
+            <p data-l="en">For interviews or a workplace visit, please email me.</p>
+            <a class="mail" href="mailto:kusaldeelakawork@gmail.com?subject=%E6%8E%A1%E7%94%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">kusaldeelakawork<wbr>@gmail.com</a>
+            <a class="btn" href="mailto:kusaldeelakawork@gmail.com?subject=%E6%8E%A1%E7%94%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"><span data-l="ja">メールを送る</span><span data-l="en">Send an email</span></a>
           </div>
-
-          <form class="form" id="contact-form" method="post" novalidate>
-            <div class="field">
-              <label for="f-name">お名前</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required>
-              <p class="field__error" id="f-name-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="f-company">会社名・屋号 <span class="field__optional">任意</span></label>
-              <input id="f-company" name="company" type="text" autocomplete="organization">
-            </div>
-            <div class="field">
-              <label for="f-reach">電話番号またはメールアドレス</label>
-              <input id="f-reach" name="reach" type="text" autocomplete="email" required>
-              <p class="field__error" id="f-reach-error" hidden></p>
-            </div>
-            <fieldset class="field field--choices">
-              <legend>ご相談の内容</legend>
-              <div class="choices">
-                <label class="choice"><input type="radio" name="topic" value="ウェブサイト制作" checked><span>ウェブサイト制作</span></label>
-                <label class="choice"><input type="radio" name="topic" value="ブランディング"><span>ブランディング</span></label>
-                <label class="choice"><input type="radio" name="topic" value="両方"><span>両方</span></label>
-                <label class="choice"><input type="radio" name="topic" value="まだ決まっていない"><span>まだ決まっていない</span></label>
-              </div>
-            </fieldset>
-            <div class="field">
-              <label for="f-message">メッセージ</label>
-              <textarea id="f-message" name="message" rows="5" required data-lenis-prevent></textarea>
-              <p class="field__error" id="f-message-error" hidden></p>
-            </div>
-            <div class="field field--trap" aria-hidden="true">
-              <label for="f-website">この欄は空のままにしてください</label>
-              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
-            </div>
-            <p class="form__note">いただいた情報は、ご相談への返信のためだけに使います。</p>
-            <button class="btn btn--submit" type="submit">相談を送る</button>
-            <div class="form__status" id="form-status" role="status" aria-live="polite" hidden></div>
-          </form>
+          <div class="contact__more">
+            <h3 class="subheading"><span data-l="ja">資料</span><span data-l="en">Documents</span></h3>
+            <ul class="docs">
+              <li><a href="assets/resume/kusal-deelaka-shokumukeirekisho.pdf" download><span data-l="ja">職務経歴書</span><span data-l="en">Japanese CV (職務経歴書)</span></a><span>PDF</span></li>
+              <li><a href="assets/resume/kusal-deelaka-resume-en.pdf" download><span data-l="ja">英文レジュメ</span><span data-l="en">Résumé in English</span></a><span>PDF</span></li>
+              <li><a href="profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a><span>Web</span></li>
+              <li><a href="case/"><span data-l="ja">制作事例</span><span data-l="en">Case studies</span></a><span>Web</span></li>
+              <li><a href="https://github.com/Kdeelaka" rel="noopener">GitHub</a><span>Kdeelaka</span></li>
+            </ul>
+          </div>
         </div>
       </div>
 
       <footer class="footer" id="footer">
         <div class="footer__inner">
-          <p>ウェブデザイン・ブランディング</p>
-          <nav class="footer__links" aria-label="フッター">
-            <a href="#mission">想い</a>
-            <a href="#services">できること</a>
-            <a href="#works">制作実績</a>
-            <a href="#contact">ご相談</a>
-            <a href="profile/">採用ご担当者様へ</a>
+          <p><span data-l="ja">ウェブデザイナー・フロントエンド開発</span><span data-l="en">Web designer and front-end developer</span></p>
+          <nav class="footer__links" aria-label="Footer">
+            <a href="#works"><span data-l="ja">制作事例</span><span data-l="en">Work</span></a>
+            <a href="#design"><span data-l="ja">デザイン</span><span data-l="en">Design</span></a>
+            <a href="profile/"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+            <a href="#contact"><span data-l="ja">ご連絡</span><span data-l="en">Contact</span></a>
+            <a href="https://github.com/Kdeelaka" rel="noopener">GitHub</a>
           </nav>
-          <a class="tel" data-tel href="#"></a>
+          <a class="footer__mail" href="mailto:kusaldeelakawork@gmail.com">kusaldeelakawork@gmail.com</a>
           <p class="footer__copy">&copy; 2026 Kusal Deelaka</p>
         </div>
         <p class="wordmark" id="wordmark" aria-hidden="true"><span class="ph">ディーラカ</span></p>
@@ -358,7 +453,7 @@
   <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursor-label"></span></div>
 
   <noscript>
-    <p class="noscript">このページの映像と制作実績の表示には JavaScript が必要です。お電話は 070-6693-1812 まで。</p>
+    <p class="noscript">このページの映像と制作実績の表示には JavaScript が必要です。ご連絡は kusaldeelakawork@gmail.com まで。 / This page needs JavaScript for the film. Email: kusaldeelakawork@gmail.com</p>
     <style>.loader { display: none; }</style>
   </noscript>
 </body>

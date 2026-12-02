@@ -2,7 +2,7 @@
    Plain JavaScript. GSAP, ScrollTrigger and Lenis load from the CDN tags in index.html.
    The film scenes are raw WebGL2, with no 3D library.
 
-   1. Settings        5. Contact form        9. Scene players
+   1. Settings        5. Language            9. Scene players
    2. Portfolio       6. Portfolio browser   10. Scroll, type and motion
    3. Helpers         7. Film engine         11. Start
    4. Kinetic text    8. Film scenes
@@ -11,22 +11,15 @@
 (() => {
   'use strict';
 
+  // The page language is set before it is drawn (see the script in <head>).
+  // Switching language reloads the page, so text is picked once here.
+  const EN = document.documentElement.dataset.lang === 'en';
+  const T = (ja, en) => (EN ? en : ja);
+
   /* 1. Settings: everything you are likely to change. */
 
   const SITE = {
-    phone: {
-      display: '070-6693-1812',
-      tel: '+817066931812',
-    },
-
-    // Paste your LINE add-friend link here and the LINE button appears.
-    lineUrl: 'https://line.me/ti/p/7u29Cx8vdb',
-
-    // Your SSGform URL, such as 'https://ssgform.com/s/AbcDeFgHiJkL'. Until this is
-    // set, the form says so plainly and offers phone and SMS instead.
-    formEndpoint: 'https://ssgform.com/s/T8Xm3jSZbqxW',
-
-    // Scene clips, made in Google Flow. A scene with media set plays it in place of the 3D stand-in.
+    // Scene clips. A scene with media set plays it in place of the 3D stand-in.
     // Phones use the sequence when there is one, because iOS seeks video slowly.
     scenes: {
       orbit: { video: 'assets/video/scene-1-dawn.mp4', sequence: { path: 'assets/sequence/orbit/', frames: 119 } },
@@ -42,24 +35,34 @@
 
   const SITES = {
     nandemo: {
-      name: 'なんでも110番',
-      summary: '残置物撤去から車のこと、害獣駆除まで、幅広いサービスを迷わず探せるサイトです。どのページからも、電話とLINEへすぐつながります。',
+      name: T('なんでも110番', 'Nandemo 110'),
+      summary: T(
+        '残置物撤去から車のこと、害獣駆除まで、幅広いサービスを迷わず探せるサイトです。どのページからも、電話とLINEへすぐつながります。',
+        'A site where visitors can quickly find any of many services, from clearing out homes to car help and pest control. Phone and LINE are one tap away on every page.',
+      ),
       facts: [
-        ['業種', '便利屋'],
-        ['地域', '山口県・北九州市'],
-        ['担当', 'ウェブサイト制作'],
-        ['規模', '全10ページ'],
+        [T('業種', 'Business'), T('便利屋', 'Handyman services')],
+        [T('地域', 'Area'), T('山口県・北九州市', 'Yamaguchi and Kitakyushu')],
+        [T('担当', 'My role'), T('構成・デザイン・制作・公開', 'Structure, design, build, launch')],
+        [T('規模', 'Size'), T('全10ページ', '10 pages')],
       ],
+      caseUrl: 'case/nandemo110/',
+      live: false, // the site is paused for now, so the card links to the case study only
     },
     ryokan: {
       name: '湯宿 しじま',
-      summary: '架空の温泉宿のために作ったコンセプト作品です。スクロールすると障子がひらき、庭から露天風呂までを3Dで歩けます。春夏秋冬を切り替えると、光や木々、客室の写真、献立まで季節に合わせて変わります。',
+      summary: T(
+        '架空の温泉宿のために作ったコンセプト作品です。スクロールすると障子がひらき、庭から露天風呂までを3Dで歩けます。春夏秋冬を切り替えると、光や木々、客室の写真、献立まで季節に合わせて変わります。',
+        'A concept site for a fictional hot-spring inn. Scrolling slides the paper doors open and walks you through the garden to the outdoor bath in 3D. Switching the season changes the light, the trees, the room photos and the menu.',
+      ),
       facts: [
-        ['業種', '温泉旅館（架空）'],
-        ['種別', 'コンセプト作品'],
-        ['担当', 'デザイン・3D表現・制作'],
-        ['技術', 'WebGL2によるリアルタイム3D'],
+        [T('業種', 'Business'), T('温泉旅館（架空）', 'Hot-spring inn (fictional)')],
+        [T('種別', 'Type'), T('コンセプト作品', 'Concept work')],
+        [T('担当', 'My role'), T('デザイン・3D表現・制作', 'Design, 3D, build')],
+        [T('技術', 'Tech'), T('WebGL2によるリアルタイム3D', 'Real-time 3D with WebGL2')],
       ],
+      caseUrl: 'case/shijima/',
+      live: true,
     },
   };
 
@@ -67,32 +70,32 @@
   const THUMBS = [
     {
       site: 'nandemo', slug: 'nandemo-top', kind: 'pc', pc: 2, sp: 3,
-      label: 'なんでも110番 トップページ', page: 'トップページ', path: 'nandemo110.com',
+      label: T('なんでも110番 トップページ', 'Nandemo 110 home page'), page: T('トップページ', 'Home page'), path: 'nandemo110.com',
       home: { wide: [0.03, 0.06], narrow: [0, 0.0] }, tilt: -2,
     },
     {
       site: 'nandemo', slug: 'nandemo-top', kind: 'sp', pc: 2, sp: 3,
-      label: 'スマートフォン', page: 'トップページ（スマートフォン）', path: 'nandemo110.com',
+      label: T('スマートフォン', 'Smartphone'), page: T('トップページ（スマートフォン）', 'Home page (smartphone)'), path: 'nandemo110.com',
       home: { wide: [0.97, 0.1], narrow: [0.04, 0.4] }, tilt: 3,
     },
     {
       site: 'nandemo', slug: 'nandemo-gaiju', kind: 'pc', pc: 2, sp: 4,
-      label: 'なんでも110番 害獣駆除', page: '害獣駆除ページ', path: 'nandemo110.com/gaiju/',
+      label: T('なんでも110番 害獣駆除', 'Nandemo 110 pest control'), page: T('害獣駆除ページ', 'Pest control page'), path: 'nandemo110.com/gaiju/',
       home: { wide: [0.5, 0.04], narrow: [1, 0.18] }, tilt: 2,
     },
     {
       site: 'nandemo', slug: 'nandemo-kuruma', kind: 'pc', pc: 1, sp: 2,
-      label: 'なんでも110番 車のサービス', page: '車のサービスページ', path: 'nandemo110.com/kuruma/',
+      label: T('なんでも110番 車のサービス', 'Nandemo 110 car services'), page: T('車のサービスページ', 'Car services page'), path: 'nandemo110.com/kuruma/',
       home: { wide: [0.86, 0.96], narrow: [1, 0.52] }, tilt: -3,
     },
     {
       site: 'ryokan', slug: 'ryokan', kind: 'pc', pc: 2, sp: 3,
-      label: '湯宿 しじま（コンセプト作品）', page: 'トップページ', path: 'kdeelaka.github.io/works/ryokan/',
+      label: T('湯宿 しじま（コンセプト作品）', 'Yuyado Shijima (concept work)'), page: T('トップページ', 'Home page'), path: 'kdeelaka.github.io/works/ryokan/',
       home: { wide: [0.45, 0.98], narrow: [1, 0.8] }, tilt: -1.5,
     },
     {
-      slot: true, kind: 'pc',
-      label: 'ご相談はこちら', title: '次は、あなたのサイト。',
+      slot: true, kind: 'pc', href: 'case/',
+      label: T('制作事例をすべて見る', 'See all case studies'), title: T('課題と判断は、事例ページで。', 'The thinking behind each one.'),
       home: { wide: [0.04, 0.94], narrow: [0.02, 1] }, tilt: 1.5,
     },
   ];
@@ -158,16 +161,29 @@
       [...parent.childNodes].forEach((child) => {
         if (child.nodeType === Node.TEXT_NODE) {
           const letters = document.createDocumentFragment();
+          // English keeps its spaces, and each word stays on one line.
+          let word = null;
           for (const letter of child.textContent) {
-            if (/\s/.test(letter)) continue;
+            if (/\s/.test(letter)) {
+              if (EN) letters.append(' ');
+              word = null;
+              continue;
+            }
             const ch = el('span', 'ch', letter);
             chars.push(ch);
+            let piece = ch;
             if (mask) {
-              const cell = el('span', 'cm');
-              cell.append(ch);
-              letters.append(cell);
+              piece = el('span', 'cm');
+              piece.append(ch);
+            }
+            if (EN) {
+              if (!word) {
+                word = el('span', 'word');
+                letters.append(word);
+              }
+              word.append(piece);
             } else {
-              letters.append(ch);
+              letters.append(piece);
             }
           }
           child.replaceWith(letters);
@@ -193,181 +209,18 @@
     });
   }
 
-  /* 5. Contact form */
+  /* 5. Language
+        Both languages are in the HTML. Text in the other language is removed
+        before anything is split for animation, so screen readers and the
+        kinetic type only ever see one. */
 
-  const FORM_TEXT = {
-    name: 'お名前を入力してください。',
-    reachEmpty: '電話番号またはメールアドレスを入力してください。',
-    reachFormat: '電話番号またはメールアドレスの形式を確認してください。',
-    message: 'ご相談の内容を入力してください。',
-    sent: '送信しました。内容を確認して、ご連絡します。',
-    failed: '送信できませんでした。入力内容は残っています。少し時間をおいてもう一度送るか、お電話かSMSでご連絡ください。',
-    notConnected: 'フォームはまだ接続されていないため、送信されていません。お手数ですが、お電話かSMSでご連絡ください。入力内容はSMSに引き継げます。',
-  };
-
-  const FORM_TIMEOUT = 15000;
-
-  // A Japanese keyboard left in full-width mode types wide digits and letters.
-  // This makes them plain, so the phone number or address can still be used.
-  const toHalfWidth = (text) => text.normalize('NFKC').replace(/[ー―‐−–—]/g, '-');
-
-  function isReachable(value) {
-    const text = toHalfWidth(value.trim());
-    const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text);
-    const digits = text.replace(/[\s()+-]/g, '');
-    return email || /^\d{10,13}$/.test(digits);
-  }
-
-  function initContact() {
-    $$('[data-tel]').forEach((link) => {
-      link.href = `tel:${SITE.phone.tel}`;
-      link.textContent = SITE.phone.display;
+  function initLang() {
+    const lang = EN ? 'en' : 'ja';
+    $$('[data-l]').forEach((node) => {
+      if (node.dataset.l !== lang) node.remove();
     });
-
-    const line = $('#line-link');
-    if (SITE.lineUrl) {
-      line.href = SITE.lineUrl;
-      line.hidden = false;
-    }
-
-    const form = $('#contact-form');
-    const status = $('#form-status');
-    const submit = $('[type="submit"]', form);
-    const fields = {
-      name: form.elements.name,
-      reach: form.elements.reach,
-      message: form.elements.message,
-    };
-
-    function showError(input, text) {
-      const error = $(`#${input.id}-error`);
-      error.textContent = text ?? '';
-      error.hidden = !text;
-      if (text) {
-        input.setAttribute('aria-invalid', 'true');
-        input.setAttribute('aria-describedby', error.id);
-      } else {
-        input.removeAttribute('aria-invalid');
-        input.removeAttribute('aria-describedby');
-      }
-    }
-
-    function check(key) {
-      const input = fields[key];
-      const value = input.value.trim();
-      let text = null;
-      if (key === 'name' && !value) text = FORM_TEXT.name;
-      if (key === 'message' && !value) text = FORM_TEXT.message;
-      if (key === 'reach') {
-        if (!value) text = FORM_TEXT.reachEmpty;
-        else if (!isReachable(value)) text = FORM_TEXT.reachFormat;
-      }
-      showError(input, text);
-      return !text;
-    }
-
-    Object.keys(fields).forEach((key) => {
-      fields[key].addEventListener('input', () => {
-        if (fields[key].hasAttribute('aria-invalid')) check(key);
-      });
-    });
-
-    function say(text, actions = []) {
-      status.replaceChildren(document.createTextNode(text));
-      if (actions.length) {
-        const row = el('div', 'form__status-actions');
-        actions.forEach(({ label, href }) => {
-          const link = el('a', 'btn', label);
-          link.href = href;
-          row.append(link);
-        });
-        status.append(row);
-      }
-      status.hidden = false;
-
-      // On a phone the message can land below the screen, where it would look
-      // as if nothing happened.
-      const hidden = status.getBoundingClientRect().bottom + 16 - innerHeight;
-      if (hidden <= 0) return;
-      if (lenis) lenis.scrollTo(window.scrollY + hidden, { duration: 0.6 });
-      else window.scrollBy({ top: hidden, behavior: reduced ? 'auto' : 'smooth' });
-    }
-
-    function smsLink(data) {
-      const body = [
-        `お名前: ${data.name}`,
-        data.company ? `会社名・屋号: ${data.company}` : '',
-        `連絡先: ${data.reach}`,
-        `ご相談の内容: ${data.topic}`,
-        data.message,
-      ].filter(Boolean).join('\n');
-      return `sms:${SITE.phone.tel}?&body=${encodeURIComponent(body)}`;
-    }
-
-    // SSGform lays out the email from these names, and uses メールアドレス as the
-    // Reply-To, so replying to the email reaches the person who wrote.
-    function emailFields(data) {
-      const reach = toHalfWidth(data.reach.trim());
-      const body = new FormData();
-      body.append('お名前', data.name.trim());
-      if (data.company.trim()) body.append('会社名・屋号', data.company.trim());
-      body.append(reach.includes('@') ? 'メールアドレス' : '電話番号', reach);
-      body.append('ご相談の内容', data.topic);
-      body.append('メッセージ', data.message.trim());
-      return body;
-    }
-
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      status.hidden = true;
-
-      const ok = Object.keys(fields).map(check).every(Boolean);
-      if (!ok) {
-        $('[aria-invalid="true"]', form).focus();
-        return;
-      }
-
-      const data = Object.fromEntries(new FormData(form));
-      const otherWays = [
-        { label: '電話する', href: `tel:${SITE.phone.tel}` },
-        { label: 'SMSで送る', href: smsLink(data) },
-      ];
-
-      // The hidden field catches bots. A person's autofill can land there too,
-      // so nothing is sent, but the way through stays visible.
-      if (data.website) {
-        say(FORM_TEXT.failed, otherWays);
-        return;
-      }
-
-      if (!SITE.formEndpoint) {
-        say(FORM_TEXT.notConnected, otherWays);
-        return;
-      }
-
-      submit.disabled = true;
-      submit.textContent = '送信しています';
-      const sending = new AbortController();
-      const timeout = setTimeout(() => sending.abort(), FORM_TIMEOUT);
-      try {
-        const response = await fetch(SITE.formEndpoint, {
-          method: 'POST',
-          headers: { 'X-Requested-With': 'XMLHttpRequest' }, // how SSGform spots a send from script
-          body: emailFields(data),
-          signal: sending.signal,
-        });
-        // Only 200 means SSGform took the message. A failed CAPTCHA answers 204,
-        // which fetch counts as ok.
-        if (response.status !== 200) throw new Error(String(response.status));
-        form.reset();
-        say(FORM_TEXT.sent);
-      } catch {
-        say(FORM_TEXT.failed, otherWays);
-      } finally {
-        clearTimeout(timeout);
-        submit.disabled = false;
-        submit.textContent = '相談を送る';
-      }
+    $$('[data-set-lang]').forEach((link) => {
+      link.setAttribute('aria-current', String(link.dataset.setLang === lang));
     });
   }
 
@@ -375,8 +228,10 @@
         inside the same window as a new tab. */
 
   function initWorks() {
-    const HOME_ADDRESS = 'ディーラカの制作実績';
-    const HOME_STATUS = finePointer ? 'ドラッグで移動、クリックで開く' : 'タップで開く、横にスワイプで動かす';
+    const HOME_ADDRESS = T('ディーラカの制作実績', 'Work by Kusal Deelaka');
+    const HOME_STATUS = finePointer
+      ? T('ドラッグで移動、クリックで開く', 'Drag to move, click to open')
+      : T('タップで開く、横にスワイプで動かす', 'Tap to open, swipe sideways to move');
     const DRAG_START = 6;
     const WALL_BOUNCE = 0.55;
 
@@ -389,6 +244,7 @@
     const address = $('#address');
     const status = $('#status');
     status.textContent = HOME_STATUS;
+    address.textContent = HOME_ADDRESS;
     const coords = $('#coords');
     const guideX = $('#guide-x');
     const guideY = $('#guide-y');
@@ -403,8 +259,8 @@
       const node = el('button', `thumb thumb--${data.kind}${data.slot ? ' thumb--slot' : ''}`);
       node.type = 'button';
       node.style.setProperty('--i', index);
-      node.dataset.cursor = data.slot ? '相談する' : 'ドラッグ';
-      node.setAttribute('aria-label', data.slot ? `${data.title}ご相談フォームへ移動` : `${data.label}を開く`);
+      node.dataset.cursor = data.slot ? T('開く', 'Open') : T('ドラッグ', 'Drag');
+      node.setAttribute('aria-label', data.slot ? data.label : T(`${data.label}を開く`, `Open ${data.label}`));
 
       const shot = el('span', 'thumb__shot');
       if (data.slot) {
@@ -528,7 +384,7 @@
 
     function activate(item) {
       if (item.data.slot) {
-        goTo('#contact');
+        window.location.href = item.data.href;
         return;
       }
       openCard(item);
@@ -654,7 +510,7 @@
       for (let i = 1; i <= data[mode]; i += 1) {
         const img = el('img');
         img.src = `assets/works/${data.slug}/${mode}-${i}.webp`;
-        img.alt = i === 1 ? `${data.label}の画面` : '';
+        img.alt = i === 1 ? T(`${data.label}の画面`, `Screenshot: ${data.label}`) : '';
         img.draggable = false;
         page.append(img);
       }
@@ -672,12 +528,12 @@
       const view = el('div', 'card__view');
       const scroll = el('div', 'card__scroll');
       scroll.tabIndex = 0;
-      scroll.dataset.cursor = 'スクロール';
+      scroll.dataset.cursor = T('スクロール', 'Scroll');
       scroll.dataset.lenisPrevent = '';
-      scroll.setAttribute('aria-label', 'サイトのプレビュー。スクロールできます');
+      scroll.setAttribute('aria-label', T('サイトのプレビュー。スクロールできます', 'Site preview. You can scroll it'));
       let mode = data.kind === 'sp' ? 'sp' : 'pc';
       scroll.append(pageImages(data, mode));
-      const hint = el('p', 'card__hint', 'この中をスクロールできます');
+      const hint = el('p', 'card__hint', T('この中をスクロールできます', 'You can scroll inside'));
       view.append(scroll, hint);
       scroll.addEventListener('scroll', () => hint.classList.add('is-gone'), { once: true, passive: true });
 
@@ -688,8 +544,8 @@
 
       const segmented = el('div', `segmented${mode === 'sp' ? ' is-sp' : ''}`);
       segmented.setAttribute('role', 'group');
-      segmented.setAttribute('aria-label', '表示の切り替え');
-      const buttons = [['pc', 'パソコン'], ['sp', 'スマートフォン']].map(([value, label]) => {
+      segmented.setAttribute('aria-label', T('表示の切り替え', 'View'));
+      const buttons = [['pc', T('パソコン', 'Desktop')], ['sp', T('スマートフォン', 'Phone')]].map(([value, label]) => {
         const button = el('button', '', label);
         button.type = 'button';
         button.setAttribute('aria-pressed', String(value === mode));
@@ -713,14 +569,16 @@
       });
 
       const links = el('div', 'card__links');
-      const live = el('a', 'btn', 'サイトを開く');
-      live.href = `https://${data.path}`;
-      live.target = '_blank';
-      live.rel = 'noopener';
-      const talk = el('a', 'btn btn--ghost', 'このようなサイトを相談する');
-      talk.href = '#contact';
-      talk.addEventListener('click', () => closeCard({ quiet: true }));
-      links.append(live, talk);
+      const story = el('a', 'btn', T('制作事例を読む', 'Read the case study'));
+      story.href = site.caseUrl;
+      links.append(story);
+      if (site.live) {
+        const live = el('a', 'btn btn--ghost', T('サイトを開く', 'Open the site'));
+        live.href = `https://${data.path}`;
+        live.target = '_blank';
+        live.rel = 'noopener';
+        links.append(live);
+      }
 
       info.append(heading, segmented, el('p', 'card__text', site.summary), facts, links);
       card.append(view, info);
@@ -760,14 +618,14 @@
       tab.append(el('span', 'tab__dot'), el('span', '', site.name));
       const close = el('button', 'tab__close', '×');
       close.type = 'button';
-      close.setAttribute('aria-label', `${site.name}を閉じる`);
+      close.setAttribute('aria-label', T(`${site.name}を閉じる`, `Close ${site.name}`));
       close.addEventListener('click', () => closeCard());
       tab.append(close);
       homeTab.classList.remove('is-active');
       tabs.append(tab);
 
       address.textContent = data.path;
-      status.textContent = 'Escキーで閉じる';
+      status.textContent = T('Escキーで閉じる', 'Press Esc to close');
       open = { item, card, tab };
       scroll.focus({ preventScroll: true });
     }
@@ -1299,9 +1157,9 @@
       const { canvas, g } = sheetCanvas(760, 500);
       const rows = [
         [[GLOW, '<section'], [EMBER, ' class="story"'], [GLOW, '>']],
-        [[GLOW, '  <h1>'], [PAPER, '物語が、ブランドになる。'], [GLOW, '</h1>']],
-        [[GLOW, '  <p>'], [PAPER, 'あなたの歩みを'], [GLOW, '</p>']],
-        [[GLOW, '  <a'], [EMBER, ' href="tel:"'], [GLOW, '>'], [PAPER, '電話する'], [GLOW, '</a>']],
+        [[GLOW, '  <h1>'], [PAPER, 'デザインから、実装まで。'], [GLOW, '</h1>']],
+        [[GLOW, '  <p>'], [PAPER, 'Kusal Deelaka'], [GLOW, '</p>']],
+        [[GLOW, '  <a'], [EMBER, ' href="case/"'], [GLOW, '>'], [PAPER, '制作事例'], [GLOW, '</a>']],
         [[GLOW, '</section>']],
         [],
         [[EMBER, '.story'], [PAPER, ' {']],
@@ -1381,11 +1239,11 @@
         g.stroke();
       });
       node(380, 76, 'トップ', true);
-      node(150, 262, 'サービス');
-      node(380, 262, '料金');
-      node(610, 262, '会社概要');
+      node(150, 262, 'できること');
+      node(380, 262, 'デザイン');
+      node(610, 262, 'プロフィール');
       node(150, 410, '事例');
-      node(610, 410, 'ご相談');
+      node(610, 410, '連絡');
       return canvas;
     },
   };
@@ -2594,7 +2452,7 @@
   }
 
   function start() {
-    initContact();
+    initLang();
     initWorks();
 
     document.addEventListener('click', (event) => {
