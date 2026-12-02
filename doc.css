@@ -260,6 +260,7 @@ html[data-lang="en"] [data-l="ja"] { display: none !important; }
   background: var(--line);
 }
 .facts > div { padding: 14px 18px; background: var(--plum); }
+.facts > .facts__wide { grid-column: 1 / -1; }
 .facts dt { color: var(--mist); font-size: 0.75rem; letter-spacing: 0.1em; }
 .facts dd { margin-top: 2px; font-weight: 700; font-size: 0.9375rem; line-height: 1.6; }
 .facts a { color: var(--glow); }
@@ -585,6 +586,9 @@ figcaption, .note {
 .timeline time, .timeline .when { color: var(--mist); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
 .timeline h3 { margin: 0 !important; font-size: 1rem; line-height: 1.6; }
 .timeline p { margin-top: 2px; color: var(--mist); font-size: 0.9375rem; line-height: 1.8; }
+.timeline .role { margin-top: 6px; color: var(--paper); font-size: 0.9375rem; line-height: 1.7; }
+.timeline ul { margin-top: 8px; color: var(--mist); font-size: 0.9375rem; line-height: 1.8; }
+.sec__body .timeline ul > li + li { margin-top: 0.3em; }
 
 .callout {
   padding: 18px 20px;

@@ -618,6 +618,10 @@ main { position: relative; z-index: 3; }
   font-variant-numeric: lining-nums tabular-nums;
 }
 
+/* A four-digit year needs a smaller size than the other figures to fit its column. */
+.stat__year { font-size: 0.72em; line-height: calc(1 / 0.72); }
+.stat__year + .stat__unit { font-size: 0.26em; }
+
 .stat__unit {
   margin-left: 0.14em;
   color: var(--glow);
